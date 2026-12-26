@@ -1,0 +1,28 @@
+hash check OK
+sets 36 of 36
+B1 34 share 0.944 median rise 0.182 p 2.0372681319713593e-10 {'lgb': np.float64(1.0186340659856796e-10), 'lr': np.float64(3.1914012701108647e-07), 'rf': np.float64(6.121048427628019e-06)}
+B2 34 0.944 2.764863893389702e-10
+B3 accuracy change, points -0.081
+B4 0.9498069498069499 9.882599929327425e-19 deleted correct share median 0.0623
+B5 {'cl': 0.4709, 'cl+iso': 0.3827, 'cl+platt': 0.3497, 'cl+platt_str': 0.3493, 'clean': 0.3328, 'corr_only': 0.3419, 'irbl': 0.3971, 'prop': 0.3397, 'random': 0.3942, 'rates': 0.3563, 'raw': 0.3923, 'raw+platt': 0.3494, 'raw_map': 0.3456, 'stack': 0.3461}
+    raw 36 1.0 1.16e-10 median 12.2% lower
+    cl 36 1.0 1.16e-10 median 19.9% lower
+    cl+iso 36 1.0 1.16e-10 median 9.2% lower
+    raw+platt 35 0.972 4.07e-10 median 1.8% lower
+    cl+platt 34 0.944 6.11e-10 median 2.4% lower
+    stack 32 0.889 2.44e-07 median 1.7% lower
+    rates 34 0.944 7.36e-09 median 4.5% lower
+    irbl 36 1.0 1.16e-10 median 14.9% lower
+B7 {'cl': 0.0559, 'cl+iso': 0.0493, 'cl+platt': 0.044, 'cl+platt_str': 0.0439, 'clean': 0.0418, 'corr_only': 0.043, 'irbl': 0.0503, 'prop': 0.0427, 'random': 0.0508, 'rates': 0.0439, 'raw': 0.0506, 'raw+platt': 0.044, 'raw_map': 0.0435, 'stack': 0.0436}
+    raw 36 1.0 1.16e-10 median 14.0% lower
+    cl 35 0.972 1.46e-10 median 17.6% lower
+    cl+iso 36 1.0 1.16e-10 median 11.5% lower
+    raw+platt 34 0.944 4.07e-09 median 2.1% lower
+    cl+platt 33 0.917 4.07e-09 median 2.1% lower
+    stack 30 0.833 1.30e-06 median 1.6% lower
+    rates 34 0.944 1.78e-06 median 2.2% lower
+    irbl 36 1.0 1.16e-10 median 15.3% lower
+B6 {('lgb', 'raw+platt'): (np.int64(35), '9.3e-09'), ('lgb', 'cl+platt'): (np.int64(32), '6.3e-10'), ('lgb', 'stack'): (np.int64(32), '1.4e-07'), ('lr', 'raw+platt'): (np.int64(33), '1.0e-09'), ('lr', 'cl+platt'): (np.int64(28), '4.5e-06'), ('lr', 'stack'): (np.int64(28), '3.0e-06'), ('rf', 'raw+platt'): (np.int64(31), '1.1e-06'), ('rf', 'cl+platt'): (np.int64(34), '2.5e-09'), ('rf', 'stack'): (np.int64(29), '5.3e-04')}
+B8 1.0
+{'B1': 'PASS', 'B2': 'PASS', 'B3': 'PASS', 'B4': 'PASS', 'B5': 'PASS', 'B6': 'PASS', 'B7': 'PASS', 'B8': 'PASS'}
+VERDICT PASSED

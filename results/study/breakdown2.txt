@@ -1,0 +1,66 @@
+FRESH ll cl worse 17 / 36 med -0.8 | prop better than raw 36 cl 36 tuned 36 stack 34
+FRESH brier cl worse 8 / 36 med -9.0 | prop better than raw 36 cl 36 tuned 36 stack 35
+FRESH ece cl worse 10 / 36 med -33.9 | prop better than raw 36 cl 36 tuned 36 stack 27
+FRESH cost cl worse 13 / 36 med -4.3 | prop better than raw 36 cl 36 tuned 36 stack 35
+FRESH none ll cl worse 36 / 36 med 11.9 | prop better than raw 35 cl 36 tuned 36 stack 36
+FRESH none brier cl worse 36 / 36 med 4.8 | prop better than raw 36 cl 36 tuned 36 stack 36
+FRESH none ece cl worse 28 / 36 med 35.4 | prop better than raw 33 cl 34 tuned 36 stack 36
+FRESH none cost cl worse 35 / 36 med 7.3 | prop better than raw 36 cl 36 tuned 36 stack 36
+FRESH noisy ll cl worse 17 / 36 med -2.9 | prop better than raw 36 cl 36 tuned 36 stack 34
+FRESH noisy brier cl worse 8 / 36 med -10.9 | prop better than raw 36 cl 36 tuned 36 stack 34
+FRESH noisy ece cl worse 10 / 36 med -37.4 | prop better than raw 36 cl 36 tuned 36 stack 24
+FRESH noisy cost cl worse 12 / 36 med -6.1 | prop better than raw 36 cl 36 tuned 36 stack 34
+FRESH overlap ll cl worse 16 / 24 med 7.0 | prop better than raw 24 cl 24 tuned 24 stack 23
+FRESH overlap brier cl worse 8 / 24 med -4.3 | prop better than raw 24 cl 24 tuned 24 stack 23
+FRESH overlap ece cl worse 10 / 24 med -18.0 | prop better than raw 24 cl 24 tuned 24 stack 19
+FRESH overlap cost cl worse 12 / 24 med 0.1 | prop better than raw 24 cl 24 tuned 24 stack 23
+alle ll cl worse 25 / 25 med 10.5 | prop better than raw 25 cl 25 tuned 17 stack 25
+alle brier cl worse 24 / 25 med 4.6 | prop better than raw 25 cl 25 tuned 12 stack 24
+alle ece cl worse 23 / 25 med 7.7 | prop better than raw 25 cl 25 tuned 22 stack 23
+alle cost cl worse 25 / 25 med 7.2 | prop better than raw 25 cl 25 tuned 18 stack 25
+cifar ll cl worse 0 / 5 med -15.7 | prop better than raw 5 cl 5 tuned 5 stack 1
+cifar brier cl worse 0 / 5 med -13.8 | prop better than raw 5 cl 5 tuned 5 stack 0
+cifar ece cl worse 0 / 5 med -57.6 | prop better than raw 5 cl 5 tuned 5 stack 2
+cifar cost cl worse 0 / 5 med -17.9 | prop better than raw 5 cl 5 tuned 5 stack 0
+kept 32
+no-repeat: H1a 32 32 H1b 14 21 prop beats {'raw': 32, 'cl': 32, 'tuned': 32, 'caltuned': 32, 'stack': 30, 'raw+platt': 32, 'cl+platt': 32, 'lwcal': 32, 'rates': 32, 'irbl': 32}
+<class 'list'> [{'name': 'npz_asp', 'path': 'C:/Projects/q1-paper5-phase1/data_raw/npz_asp.npz', 'rule': 'largest class vs rest', 'rows': 1212, 'features': 138, 'minority': 0.198, 'ok': True}, {'name': 'npz_ctg', 'path': 'C:/Projects/q1-paper5-phase1/data_raw/npz_ctg.npz', 'rule': 'largest class vs rest', 'rows': 2126, 'features': 22, 'minority': 0.222, 'ok': True}, {'name': 'npz_dropout', 'path': 'C:/Projects/q1-paper5-phase1/data_raw/npz_dropout.npz', 'rule': 'largest class vs rest', 'rows': 4424, 'features': 36, 'minority': 0.499, 'ok': True}, {'name': 'npz_drybean', 'path': 'C:/Projects/q1-paper5-phase1/data_raw/npz_drybean.npz', 'rule': 'largest class vs rest', 'rows': 13611, 'features': 16, 'minority': 0.261, 'ok': True}, {'name': 'npz_wine', 'path': 'C:/Projects/q1-paper5-phase1/data_raw/npz_wine.npz', 'rule': 'largest class vs rest', 'rows': 6497, 'features': 11, 'minority': 0.437, 'ok': True},
+                 amb     cl%  prop_vs_stack%
+set                                         
+F42225         0.026 -57.073           3.477
+G43751         0.028 -27.090           6.834
+npz_drybean    0.036 -41.241           4.667
+G4548          0.036 -36.504           3.638
+npz_ccpp       0.041 -46.847           6.506
+F44992         0.048   8.495          -0.118
+npz_ctg        0.050 -12.476          13.769
+npz_seoulbike  0.070 -24.517           2.829
+npz_supercon   0.076 -21.527           6.620
+G197           0.080 -24.334           3.134
+F44983         0.083 -24.183           2.756
+F42731         0.097 -20.201           2.800
+F296           0.107 -15.605           1.471
+npz_concrete   0.109  -3.167          16.301
+npz_asp        0.111  24.445           8.946
+npz_airfoil    0.112   2.202          11.220
+G43927         0.125   8.108           0.890
+F44975         0.128 -20.161          -2.340
+F537           0.130 -12.956           1.141
+G503           0.134 -11.322           2.685
+F44143         0.141   6.297           4.154
+npz_dropout    0.143  -1.474           3.644
+G43752         0.149  -0.222           2.292
+G44026         0.158   4.610           2.623
+F574           0.160  -4.068           1.103
+npz_crime      0.169  10.638           3.834
+G189           0.186   7.163           2.204
+G198           0.198  24.173           1.796
+npz_abalone    0.203   7.064           2.137
+F44963         0.205   6.935           1.251
+F42571         0.240  11.525           0.577
+F44993         0.254  29.125           1.281
+G43963         0.280  25.548           1.432
+G23515         0.313  38.864           2.012
+npz_wine       0.368  40.263           2.689
+G44039         0.450  47.232           0.825
+filters worse than raw /36: {'cl': (17, np.float64(-0.8)), 'margin': (20, np.float64(2.8)), 'enn': (18, np.float64(-0.0)), 'half': (27, np.float64(24.1)), 'random': (35, np.float64(0.6)), 'relabel': (19, np.float64(1.3)), 'tuned': (3, np.float64(-10.4)), 'caltuned': (3, np.float64(-12.1))}

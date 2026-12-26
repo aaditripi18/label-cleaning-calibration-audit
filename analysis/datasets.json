@@ -1,0 +1,492 @@
+{
+ "pools": {
+  "TEST": [
+   "G43430",
+   "F23512",
+   "F1486",
+   "F722",
+   "F41150",
+   "npz_grid",
+   "F45035",
+   "npz_banknote",
+   "npz_phishing",
+   "G43635",
+   "G41146",
+   "npz_bankruptcy",
+   "G45062",
+   "F41166",
+   "G43439",
+   "F41162",
+   "G45074",
+   "G44052",
+   "F45038",
+   "npz_adult",
+   "G1475",
+   "G43455",
+   "G41027",
+   "G298",
+   "npz_credit",
+   "G45023",
+   "npz_spambase",
+   "npz_rice",
+   "F4135",
+   "G40922",
+   "F41168",
+   "F846",
+   "G42932",
+   "npz_qsar",
+   "G43947",
+   "npz_magic"
+  ],
+  "DEV": [
+   "G41169",
+   "G44231",
+   "F151",
+   "npz_german",
+   "npz_htru2",
+   "G1489",
+   "G43889",
+   "G40672",
+   "G310",
+   "F23517",
+   "G45037",
+   "G1217",
+   "npz_shoppers",
+   "F42734",
+   "G1497",
+   "G1044",
+   "G1046",
+   "F1169"
+  ],
+  "FRESH": [
+   "npz_asp",
+   "npz_ctg",
+   "npz_dropout",
+   "npz_drybean",
+   "npz_wine",
+   "npz_abalone",
+   "npz_airfoil",
+   "npz_ccpp",
+   "npz_concrete",
+   "npz_crime",
+   "npz_seoulbike",
+   "npz_supercon",
+   "G189",
+   "G197",
+   "G198",
+   "G23515",
+   "G503",
+   "G4548",
+   "G43751",
+   "G43752",
+   "G43927",
+   "G43963",
+   "G44026",
+   "G44039",
+   "F296",
+   "F537",
+   "F574",
+   "F42225",
+   "F42571",
+   "F42731",
+   "F44143",
+   "F44963",
+   "F44975",
+   "F44983",
+   "F44992",
+   "F44993"
+  ]
+ },
+ "openml": {
+  "F1169": {
+   "name": "airlines",
+   "version": "1",
+   "target": "Delay",
+   "licence": "Public"
+  },
+  "F1486": {
+   "name": "nomao",
+   "version": "1",
+   "target": "Class",
+   "licence": "Public"
+  },
+  "F151": {
+   "name": "electricity",
+   "version": "1",
+   "target": "class",
+   "licence": "Public"
+  },
+  "F23512": {
+   "name": "higgs",
+   "version": "2",
+   "target": "class",
+   "licence": "Public"
+  },
+  "F23517": {
+   "name": "numerai28.6",
+   "version": "2",
+   "target": "attribute_21",
+   "licence": "Public"
+  },
+  "F296": {
+   "name": "Ailerons",
+   "version": "1",
+   "target": "goal",
+   "licence": "Public"
+  },
+  "F41150": {
+   "name": "MiniBooNE",
+   "version": "1",
+   "target": "signal",
+   "licence": "CC0"
+  },
+  "F41162": {
+   "name": "kick",
+   "version": "1",
+   "target": "IsBadBuy",
+   "licence": "CC0"
+  },
+  "F41166": {
+   "name": "volkert",
+   "version": "1",
+   "target": "class",
+   "licence": "Public"
+  },
+  "F41168": {
+   "name": "jannis",
+   "version": "1",
+   "target": "class",
+   "licence": "Public"
+  },
+  "F4135": {
+   "name": "Amazon_employee_access",
+   "version": "1",
+   "target": "target",
+   "licence": "Public"
+  },
+  "F42225": {
+   "name": "diamonds",
+   "version": "1",
+   "target": "price",
+   "licence": "public domain"
+  },
+  "F42571": {
+   "name": "Allstate_Claims_Severity",
+   "version": "1",
+   "target": "loss",
+   "licence": "Public"
+  },
+  "F42731": {
+   "name": "house_sales",
+   "version": "3",
+   "target": "price",
+   "licence": "CC0 Public Domain"
+  },
+  "F42734": {
+   "name": "okcupid-stem",
+   "version": "3",
+   "target": "job",
+   "licence": "Public"
+  },
+  "F44143": {
+   "name": "nyc-taxi-green-dec-2016",
+   "version": "10",
+   "target": "tipamount",
+   "licence": "Public"
+  },
+  "F44963": {
+   "name": "physiochemical_protein",
+   "version": "7",
+   "target": "RMSD",
+   "licence": "CC BY 4.0"
+  },
+  "F44975": {
+   "name": "wave_energy",
+   "version": "6",
+   "target": "energy_total",
+   "licence": "CC BY 4.0"
+  },
+  "F44983": {
+   "name": "miami_housing",
+   "version": "2",
+   "target": "SALE_PRC",
+   "licence": "CC0: Public Domain"
+  },
+  "F44992": {
+   "name": "fps_benchmark",
+   "version": "2",
+   "target": "FPS",
+   "licence": "CC BY"
+  },
+  "F44993": {
+   "name": "health_insurance",
+   "version": "3",
+   "target": "whrswk",
+   "licence": "GPL (>= 2)"
+  },
+  "F45035": {
+   "name": "albert",
+   "version": "2",
+   "target": "class",
+   "licence": "Public"
+  },
+  "F45038": {
+   "name": "road-safety",
+   "version": "7",
+   "target": "SexofDriver",
+   "licence": "Public"
+  },
+  "F537": {
+   "name": "houses",
+   "version": "1",
+   "target": "median_house_value",
+   "licence": "Public"
+  },
+  "F574": {
+   "name": "house_16H",
+   "version": "1",
+   "target": "price",
+   "licence": "Public"
+  },
+  "F722": {
+   "name": "pol",
+   "version": "2",
+   "target": "binaryClass",
+   "licence": "Public"
+  },
+  "F846": {
+   "name": "elevators",
+   "version": "2",
+   "target": "binaryClass",
+   "licence": "Public"
+  },
+  "G1044": {
+   "name": "eye_movements",
+   "version": "1",
+   "target": "label",
+   "licence": "Public"
+  },
+  "G1046": {
+   "name": "mozilla4",
+   "version": "1",
+   "target": "state",
+   "licence": "Public"
+  },
+  "G1217": {
+   "name": "Click_prediction_small",
+   "version": "2",
+   "target": "click",
+   "licence": "Public"
+  },
+  "G1475": {
+   "name": "first-order-theorem-proving",
+   "version": "1",
+   "target": "Class",
+   "licence": "Public"
+  },
+  "G1489": {
+   "name": "phoneme",
+   "version": "1",
+   "target": "Class",
+   "licence": "Public"
+  },
+  "G1497": {
+   "name": "wall-robot-navigation",
+   "version": "1",
+   "target": "Class",
+   "licence": "Public"
+  },
+  "G189": {
+   "name": "kin8nm",
+   "version": "1",
+   "target": "y",
+   "licence": "Public"
+  },
+  "G197": {
+   "name": "cpu_act",
+   "version": "1",
+   "target": "usr",
+   "licence": "Public"
+  },
+  "G198": {
+   "name": "delta_elevators",
+   "version": "1",
+   "target": "Se",
+   "licence": "Public"
+  },
+  "G23515": {
+   "name": "sulfur",
+   "version": "1",
+   "target": "y1",
+   "licence": "Public"
+  },
+  "G298": {
+   "name": "coil2000",
+   "version": "1",
+   "target": "CARAVAN",
+   "licence": "Public"
+  },
+  "G310": {
+   "name": "mammography",
+   "version": "1",
+   "target": "class",
+   "licence": "Public"
+  },
+  "G40672": {
+   "name": "fars",
+   "version": "1",
+   "target": "class",
+   "licence": "public"
+  },
+  "G40922": {
+   "name": "Run_or_walk_information",
+   "version": "1",
+   "target": "activity",
+   "licence": "Public"
+  },
+  "G41027": {
+   "name": "jungle_chess_2pcs_raw_endgame_complete",
+   "version": "1",
+   "target": "class",
+   "licence": "Public"
+  },
+  "G41146": {
+   "name": "sylvine",
+   "version": "1",
+   "target": "class",
+   "licence": "Public"
+  },
+  "G41169": {
+   "name": "helena",
+   "version": "1",
+   "target": "class",
+   "licence": "Public"
+  },
+  "G42932": {
+   "name": "avila",
+   "version": "1",
+   "target": null,
+   "licence": "Public"
+  },
+  "G43430": {
+   "name": "CSGO-Round-Winner-Classification",
+   "version": "1",
+   "target": null,
+   "licence": "CC0: Public Domain"
+  },
+  "G43439": {
+   "name": "Medical-Appointment-No-Shows",
+   "version": "1",
+   "target": "No-show",
+   "licence": "CC BY-NC-SA 4.0"
+  },
+  "G43455": {
+   "name": "Sloan-Digital-Sky-Survey-DR16",
+   "version": "1",
+   "target": null,
+   "licence": "CC BY-SA 4.0"
+  },
+  "G43635": {
+   "name": "League-of-Legends-Diamond-Games-(First-15-Minutes)",
+   "version": "1",
+   "target": null,
+   "licence": "CC0: Public Domain"
+  },
+  "G43751": {
+   "name": "Solar-Radiation-Prediction",
+   "version": "1",
+   "target": null,
+   "licence": "Database: Open Database, Contents: Database Contents"
+  },
+  "G43752": {
+   "name": "Crowdedness-at-the-Campus-Gym",
+   "version": "1",
+   "target": null,
+   "licence": "Database: Open Database, Contents: Database Contents"
+  },
+  "G43889": {
+   "name": "law-school-admission-bianry",
+   "version": "1",
+   "target": "ugpagt3",
+   "licence": "Public"
+  },
+  "G43927": {
+   "name": "avocado_sales",
+   "version": "1",
+   "target": "AveragePrice",
+   "licence": "public"
+  },
+  "G43947": {
+   "name": "KDDCup09_upselling",
+   "version": "2",
+   "target": "UPSELLING",
+   "licence": "Public"
+  },
+  "G43963": {
+   "name": "CPS1988",
+   "version": "1",
+   "target": "wage",
+   "licence": "Public"
+  },
+  "G44026": {
+   "name": "fifa",
+   "version": "1",
+   "target": "wage_eur",
+   "licence": "See source"
+  },
+  "G44039": {
+   "name": "yprop_4_1",
+   "version": "2",
+   "target": "oz252",
+   "licence": "Public"
+  },
+  "G44052": {
+   "name": "compass",
+   "version": "1",
+   "target": "is_recid",
+   "licence": "See source"
+  },
+  "G44231": {
+   "name": "mobile_churn",
+   "version": "1",
+   "target": "churn",
+   "licence": "Unknown"
+  },
+  "G45023": {
+   "name": "heloc",
+   "version": "1",
+   "target": "RiskPerformance",
+   "licence": "See source"
+  },
+  "G45037": {
+   "name": "BitcoinHeist_Ransomware",
+   "version": "2",
+   "target": "label",
+   "licence": "Public"
+  },
+  "G45062": {
+   "name": "shrutime",
+   "version": "1",
+   "target": "class",
+   "licence": "Public"
+  },
+  "G45074": {
+   "name": "Shipping",
+   "version": "1",
+   "target": "class",
+   "licence": "Public"
+  },
+  "G4548": {
+   "name": "BuzzinsocialmediaTomsHardware",
+   "version": "1",
+   "target": null,
+   "licence": "Public"
+  },
+  "G503": {
+   "name": "wind",
+   "version": "1",
+   "target": "MAL",
+   "licence": "Public"
+  }
+ }
+}

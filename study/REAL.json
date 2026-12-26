@@ -1,0 +1,242 @@
+[
+ {
+  "name": "alle00",
+  "src": "allenoise",
+  "a": "Allegro > Culture and Entertainment > Books and Comics > Elementary and High School Textbooks",
+  "b": "Allegro > Culture and Entertainment > Books and Comics > Science and Popular Science",
+  "rows": 9500,
+  "wrong": 0.3069
+ },
+ {
+  "name": "alle01",
+  "src": "allenoise",
+  "a": "Allegro > Home and Garden > Furniture > Bathroom and Toilet",
+  "b": "Allegro > Home and Garden > Furniture > Kitchen",
+  "rows": 1687,
+  "wrong": 0.1553
+ },
+ {
+  "name": "alle02",
+  "src": "allenoise",
+  "a": "Allegro > Collections and Art > Handmade > Handmade Items",
+  "b": "Allegro > Home and Garden > Equipment > Towels",
+  "rows": 1159,
+  "wrong": 0.1475
+ },
+ {
+  "name": "alle03",
+  "src": "allenoise",
+  "a": "Allegro > Home and Garden > Construction Work and Equipment > Construction Equipment and Accessories",
+  "b": "Allegro > Home and Garden > Construction Work and Equipment > Fences and Gates",
+  "rows": 1927,
+  "wrong": 0.1474
+ },
+ {
+  "name": "alle04",
+  "src": "allenoise",
+  "a": "Allegro > Health > Medicine Cabinet Essentials > Dietary Supplements",
+  "b": "Allegro > Sports and Travel > Gym and Fitness > Supplements and Nutrients",
+  "rows": 1427,
+  "wrong": 0.1261
+ },
+ {
+  "name": "alle05",
+  "src": "allenoise",
+  "a": "Allegro > Culture and Entertainment > Books and Comics > Fiction",
+  "b": "Allegro > Culture and Entertainment > Books and Comics > Popular Fiction, Erotica",
+  "rows": 6496,
+  "wrong": 0.1068
+ },
+ {
+  "name": "alle06",
+  "src": "allenoise",
+  "a": "Allegro > Home and Garden > Lighting > Light Sources",
+  "b": "Allegro > Home and Garden > Lighting > Lighting Accessories and Fixtures",
+  "rows": 1085,
+  "wrong": 0.0977
+ },
+ {
+  "name": "alle07",
+  "src": "allenoise",
+  "a": "Allegro > Home and Garden > Tools > Power Tools Parts",
+  "b": "Allegro > Sports and Travel > Gym and Fitness > Fitness training",
+  "rows": 1355,
+  "wrong": 0.0923
+ },
+ {
+  "name": "alle08",
+  "src": "allenoise",
+  "a": "Allegro > Kids > School Supplies > Stationery",
+  "b": "Allegro > Kids > Toys > Arts and Crafts",
+  "rows": 1306,
+  "wrong": 0.0911
+ },
+ {
+  "name": "alle09",
+  "src": "allenoise",
+  "a": "Allegro > Automotive > Garage Tools and Equipment > Garage Equipment",
+  "b": "Allegro > Business and Services > Industry > Machinery and equipment",
+  "rows": 1822,
+  "wrong": 0.0823
+ },
+ {
+  "name": "alle10",
+  "src": "allenoise",
+  "a": "Allegro > Home and Garden > Equipment > Carpets and Rugs",
+  "b": "Allegro > Home and Garden > Equipment > Other",
+  "rows": 1802,
+  "wrong": 0.0666
+ },
+ {
+  "name": "alle11",
+  "src": "allenoise",
+  "a": "Allegro > Kids > Events, Parties > Costumes",
+  "b": "Allegro > Kids > Events, Parties > Gadgets and Decorations",
+  "rows": 1723,
+  "wrong": 0.0644
+ },
+ {
+  "name": "alle12",
+  "src": "allenoise",
+  "a": "Allegro > Home and Garden > Garden > Lighting",
+  "b": "Allegro > Home and Garden > Lighting > Lamps",
+  "rows": 4206,
+  "wrong": 0.0635
+ },
+ {
+  "name": "alle13",
+  "src": "allenoise",
+  "a": "Allegro > Electronics > Audio, Video and Household Appliances > Built-in Appliances",
+  "b": "Allegro > Electronics > Audio, Video and Household Appliances > Freestanding Household Appliances",
+  "rows": 1331,
+  "wrong": 0.0601
+ },
+ {
+  "name": "alle14",
+  "src": "allenoise",
+  "a": "Allegro > Home and Garden > Construction Work and Equipment > Bathroom and Toilet",
+  "b": "Allegro > Home and Garden > Construction Work and Equipment > Hydraulic Installations and Accessories",
+  "rows": 3883,
+  "wrong": 0.0569
+ },
+ {
+  "name": "alle15",
+  "src": "allenoise",
+  "a": "Allegro > Electronics > Phones and Accessories > Smartwatches and Accessories",
+  "b": "Allegro > Sports and Travel > Sports Electronics > Smartwatches, Smartbands",
+  "rows": 1681,
+  "wrong": 0.0541
+ },
+ {
+  "name": "alle16",
+  "src": "allenoise",
+  "a": "Allegro > Home and Garden > Construction Work and Equipment > Doors",
+  "b": "Allegro > Home and Garden > Construction Work and Equipment > Windows and Window Sills",
+  "rows": 1236,
+  "wrong": 0.0477
+ },
+ {
+  "name": "alle17",
+  "src": "allenoise",
+  "a": "Allegro > Home and Garden > Garden > Water Ponds",
+  "b": "Allegro > Supermarket > Pet Supplies > Aquaristics",
+  "rows": 1109,
+  "wrong": 0.0451
+ },
+ {
+  "name": "alle18",
+  "src": "allenoise",
+  "a": "Allegro > Fashion > Clothing, Shoes, Accessories > Wedding Ceremony and Wedding Party",
+  "b": "Allegro > Supermarket > Groceries > Confectionery Decorations and Baking Products",
+  "rows": 1893,
+  "wrong": 0.0412
+ },
+ {
+  "name": "alle19",
+  "src": "allenoise",
+  "a": "Allegro > Electronics > Computers > Network Devices",
+  "b": "Allegro > Home and Garden > Equipment > Smart Home",
+  "rows": 1176,
+  "wrong": 0.04
+ },
+ {
+  "name": "alle20",
+  "src": "allenoise",
+  "a": "Allegro > Business and Services > Industry > Workwear and safety",
+  "b": "Allegro > Fashion > Clothing, Shoes, Accessories > Footwear",
+  "rows": 17705,
+  "wrong": 0.0387
+ },
+ {
+  "name": "alle21",
+  "src": "allenoise",
+  "a": "Allegro > Automotive > Garage Tools and Equipment > Manual tools",
+  "b": "Allegro > Home and Garden > Tools > Screwdrivers",
+  "rows": 1869,
+  "wrong": 0.038
+ },
+ {
+  "name": "alle22",
+  "src": "allenoise",
+  "a": "Allegro > Kids > Kids' Room > Equipment",
+  "b": "Allegro > Kids > Kids' Room > Furniture",
+  "rows": 1400,
+  "wrong": 0.0336
+ },
+ {
+  "name": "alle23",
+  "src": "allenoise",
+  "a": "Allegro > Business and Services > Industry > Construction",
+  "b": "Allegro > Home and Garden > Construction Work and Equipment > Walls and Facades",
+  "rows": 3924,
+  "wrong": 0.0334
+ },
+ {
+  "name": "alle24",
+  "src": "allenoise",
+  "a": "Allegro > Home and Garden > Garden > Awnings, Covers, Mats",
+  "b": "Allegro > Home and Garden > Garden > Other",
+  "rows": 1096,
+  "wrong": 0.0319
+ },
+ {
+  "name": "cifar0",
+  "src": "cifar10n",
+  "a": 1,
+  "b": 9,
+  "rows": 8361,
+  "wrong": 0.3166
+ },
+ {
+  "name": "cifar1",
+  "src": "cifar10n",
+  "a": 3,
+  "b": 5,
+  "rows": 7280,
+  "wrong": 0.2669
+ },
+ {
+  "name": "cifar2",
+  "src": "cifar10n",
+  "a": 4,
+  "b": 7,
+  "rows": 7063,
+  "wrong": 0.1436
+ },
+ {
+  "name": "cifar3",
+  "src": "cifar10n",
+  "a": 0,
+  "b": 8,
+  "rows": 7500,
+  "wrong": 0.1109
+ },
+ {
+  "name": "cifar4",
+  "src": "cifar10n",
+  "a": 2,
+  "b": 6,
+  "rows": 6797,
+  "wrong": 0.0984
+ }
+]

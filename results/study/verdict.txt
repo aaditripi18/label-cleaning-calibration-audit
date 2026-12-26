@@ -1,0 +1,53 @@
+sets 36 cells 5400
+H1a: clean labels, deletion worse on 36/36, p 1.5e-11, median +11.9%  -> SUPPORTED
+H1b: overlapping sets 24, deletion worse on 16, p 1.1e-02, median +7.0%  -> NOT SUPPORTED
+H2: median accuracy change +1.24 points  -> NOT SUPPORTED
+H3: rho 0.98, p 2.4e-24  -> SUPPORTED
+H4: rho 0.84, p 1.1e-10  -> SUPPORTED
+H5 rivals
+    vs raw        better on 36/36  Holm p 5.8e-11  median +18.0%
+    vs cl         better on 36/36  Holm p 5.8e-11  median +16.4%
+    vs tuned      better on 36/36  Holm p 5.8e-11  median +7.3%
+    vs caltuned   better on 36/36  Holm p 5.8e-11  median +4.7%
+H5: all comparisons above  -> SUPPORTED
+H6 rivals
+    vs raw+platt  better on 36/36  Holm p 8.7e-11  median +6.7%
+    vs cl+platt   better on 36/36  Holm p 8.7e-11  median +3.8%
+    vs lwcal      better on 36/36  Holm p 8.7e-11  median +18.0%
+    vs stack      better on 34/36  Holm p 1.3e-09  median +2.7%
+    vs rates      better on 36/36  Holm p 8.7e-11  median +14.4%
+    vs irbl       better on 36/36  Holm p 8.7e-11  median +10.3%
+H6: all comparisons above  -> SUPPORTED
+H7: no added noise, median log-loss change -1.86%  -> SUPPORTED
+H8: REAL 30 tasks, rho 0.24, p 2.0e-01  -> NOT SUPPORTED
+H9 rivals
+    vs raw        better on 30/30  Holm p 3.7e-09  median +20.8%
+    vs cl         better on 30/30  Holm p 3.7e-09  median +26.5%
+    vs tuned      better on 22/30  Holm p 1.1e-02  median +4.7%
+    vs caltuned   better on 22/30  Holm p 3.8e-02  median +3.8%
+H9: all comparisons above  -> NOT SUPPORTED
+6 of 10 supported
+m
+clean        0.3292
+prop         0.3550
+no_avg       0.3555
+srs          0.3564
+one_round    0.3664
+stack        0.3669
+cl+platt     0.3710
+caltuned     0.3742
+no_map       0.3751
+no_refit     0.3762
+tuned        0.3789
+raw+platt    0.3810
+irbl         0.4006
+rates        0.4145
+cl+iso       0.4222
+raw          0.4327
+random       0.4361
+lwcal        0.4406
+enn          0.4413
+cl           0.4441
+relabel      0.4559
+margin       0.4705
+half         0.5604

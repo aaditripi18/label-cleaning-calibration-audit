@@ -1,0 +1,12 @@
+{
+ "H1a": true,
+ "H1b": false,
+ "H2": false,
+ "H3": true,
+ "H4": true,
+ "H5": true,
+ "H6": true,
+ "H7": true,
+ "H8": false,
+ "H9": false
+}

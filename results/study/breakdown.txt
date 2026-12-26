@@ -1,0 +1,105 @@
+overall harm 17 -0.8478149107650601
+0 0.05 6 worse 1 med -38.9
+0.05 0.1 6 worse 0 med -22.9
+0.1 0.15 11 worse 4 med -1.5
+0.15 0.2 5 worse 4 med 7.2
+0.2 0.3 5 worse 5 med 11.5
+0.3 0.6 3 worse 3 med 40.3
+
+by group: cl worse/36, med%, acc change, prop beats stack, gain med
+model cat 12 -11.0 | overlap 12 24 | acc 0.68 | prop>stack 32 1.9 prop>raw 36 prop>tuned 36
+model lgb 14 -7.7 | overlap 14 24 | acc 1.17 | prop>stack 35 3.3 prop>raw 36 prop>tuned 36
+model lr 23 14.2 | overlap 19 24 | acc 1.13 | prop>stack 32 1.3 prop>raw 36 prop>tuned 36
+model rf 10 -9.7 | overlap 9 24 | acc 1.72 | prop>stack 35 2.8 prop>raw 36 prop>tuned 36
+model xgb 12 -7.9 | overlap 12 24 | acc 1.05 | prop>stack 34 3.1 prop>raw 36 prop>tuned 36
+noise asym 16 -3.0 | overlap 15 24 | acc 3.14 | prop>stack 32 1.9 prop>raw 36 prop>tuned 36
+noise bnd 20 3.7 | overlap 19 24 | acc 0.02 | prop>stack 27 1.2 prop>raw 36 prop>tuned 35
+noise none 36 11.9 | overlap 24 24 | acc -0.06 | prop>stack 36 3.4 prop>raw 35 prop>tuned 36
+noise sym10 19 2.5 | overlap 18 24 | acc 0.07 | prop>stack 34 2.2 prop>raw 36 prop>tuned 35
+noise sym20 15 -5.2 | overlap 15 24 | acc 0.31 | prop>stack 31 1.8 prop>raw 35 prop>tuned 36
+noise sym40 14 -4.5 | overlap 13 24 | acc 4.05 | prop>stack 35 4.0 prop>raw 36 prop>tuned 36
+
+overlap sets by model x noise worse count /24
+noise  asym  bnd  none  sym10  sym20  sym40
+model                                      
+cat      11   14    22     14     11      7
+lgb      12   17    24     13     11      8
+lr       18   19    22     18     19     20
+rf        8   11    22      9      7      5
+xgb      11   21    24     15     11      7
+crossover sym10 agree 28 /36 predicted worse 25 actual 19
+crossover sym20 agree 30 /36 predicted worse 15 actual 15
+crossover sym40 agree 28 /36 predicted worse 6 actual 14
+
+REAL
+alle 25 cl worse 25 10.5 acc -0.2 noise 0.082 amb 0.023 0.328 prop beats {'raw': 25, 'cl': 25, 'tuned': 17, 'caltuned': 17, 'stack': 25, 'cl+platt': 25, 'raw+platt': 24, 'clean': 1}
+cifa 5 cl worse 0 -15.7 acc 0.58 noise 0.185 amb 0.061 0.138 prop beats {'raw': 5, 'cl': 5, 'tuned': 5, 'caltuned': 5, 'stack': 1, 'cl+platt': 3, 'raw+platt': 2, 'clean': 1}
+cat cl worse 25 {'tuned': (20, np.float64(2.2)), 'caltuned': (19, np.float64(3.6)), 'stack': (25, np.float64(10.0))}
+lgb cl worse 25 {'tuned': (24, np.float64(6.5)), 'caltuned': (22, np.float64(6.9)), 'stack': (28, np.float64(9.2))}
+lr cl worse 25 {'tuned': (16, np.float64(0.5)), 'caltuned': (17, np.float64(0.8)), 'stack': (28, np.float64(7.4))}
+rf cl worse 17 {'tuned': (23, np.float64(6.4)), 'caltuned': (22, np.float64(5.3)), 'stack': (25, np.float64(6.2))}
+xgb cl worse 25 {'tuned': (24, np.float64(5.3)), 'caltuned': (23, np.float64(3.9)), 'stack': (26, np.float64(10.2))}
+m
+clean        0.210
+no_avg       0.263
+irbl         0.280
+prop         0.283
+srs          0.287
+one_round    0.291
+caltuned     0.301
+no_refit     0.303
+tuned        0.312
+stack        0.313
+raw+platt    0.314
+no_map       0.317
+cl+platt     0.319
+raw          0.410
+random       0.411
+cl           0.437
+relabel      0.440
+margin       0.446
+cl+iso       0.453
+enn          0.478
+rates        0.491
+lwcal        0.515
+half         0.523
+          amb    harm  noise  false_rm  vs_tuned  vs_cal  cross
+set                                                            
+alle00  0.105   8.464  0.304     0.038    56.487  53.636  False
+alle01  0.032   4.204  0.155     0.006    -1.652 -47.245  False
+alle02  0.032  12.977  0.144     0.010    -5.338 -48.198  False
+alle03  0.060   6.167  0.147     0.013   -12.815  -6.086  False
+alle04  0.161  21.366  0.128     0.056     7.156   6.386   True
+alle05  0.328  31.321  0.106     0.133     6.472   7.544   True
+alle06  0.055   7.882  0.093     0.015     6.125   0.088  False
+alle07  0.023   5.849  0.093     0.005   -13.738 -49.257  False
+alle08  0.079  10.477  0.088     0.021     0.489  -1.627   True
+alle09  0.095  13.596  0.083     0.031     3.156   3.803   True
+alle10  0.039  11.353  0.070     0.010     9.898   6.305  False
+alle11  0.038  16.512  0.064     0.012   -16.730 -15.531  False
+alle12  0.057  10.173  0.061     0.017     9.753   9.072   True
+alle13  0.085  17.404  0.060     0.034     1.595   3.217   True
+alle14  0.060   8.723  0.058     0.014     2.501   2.218   True
+alle15  0.087  18.433  0.052     0.057     7.325   7.855   True
+alle16  0.059  10.611  0.049     0.011     4.697   3.993   True
+alle17  0.069  11.750  0.045     0.028     4.964   4.555   True
+alle18  0.053   3.445  0.039     0.010    -4.446  -5.522   True
+alle19  0.028  10.136  0.038     0.007     4.608   6.459  False
+alle20  0.040   9.240  0.037     0.008     6.580  10.278   True
+alle21  0.063  12.934  0.037     0.022    17.314  18.512   True
+alle22  0.054   7.900  0.035     0.012    -2.552  -3.522   True
+alle23  0.111  13.414  0.033     0.028     2.314   2.474   True
+alle24  0.056   8.365  0.030     0.015    -0.218   3.485   True
+cifar0  0.076 -46.333  0.314     0.025     6.892   3.837  False
+cifar1  0.138 -14.093  0.264     0.034     4.192   3.774  False
+cifar2  0.089 -14.242  0.140     0.014    20.759  10.930  False
+cifar3  0.061 -21.098  0.110     0.006     8.035  11.441  False
+cifar4  0.064 -15.744  0.097     0.008     9.601  12.328  False
+           amb  harm  noise  false_rm  vs_tuned  vs_cal
+amb       1.00  0.24   0.24      0.84      0.42    0.44
+harm      0.24  1.00  -0.33      0.51     -0.03    0.03
+noise     0.24 -0.33   1.00      0.07      0.14   -0.02
+false_rm  0.84  0.51   0.07      1.00      0.27    0.26
+vs_tuned  0.42 -0.03   0.14      0.27      1.00    0.92
+vs_cal    0.44  0.03  -0.02      0.26      0.92    1.00
+ece vs false_rm SignificanceResult(statistic=np.float64(0.48787541713014465), pvalue=np.float64(0.006239301295313505))

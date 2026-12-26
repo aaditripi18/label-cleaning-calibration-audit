@@ -1,0 +1,326 @@
+[
+ {
+  "name": "npz_asp",
+  "path": "C:/Projects/q1-paper5-phase1/data_raw/npz_asp.npz",
+  "rule": "largest class vs rest",
+  "rows": 1212,
+  "features": 138,
+  "minority": 0.198,
+  "ok": true
+ },
+ {
+  "name": "npz_ctg",
+  "path": "C:/Projects/q1-paper5-phase1/data_raw/npz_ctg.npz",
+  "rule": "largest class vs rest",
+  "rows": 2126,
+  "features": 22,
+  "minority": 0.222,
+  "ok": true
+ },
+ {
+  "name": "npz_dropout",
+  "path": "C:/Projects/q1-paper5-phase1/data_raw/npz_dropout.npz",
+  "rule": "largest class vs rest",
+  "rows": 4424,
+  "features": 36,
+  "minority": 0.499,
+  "ok": true
+ },
+ {
+  "name": "npz_drybean",
+  "path": "C:/Projects/q1-paper5-phase1/data_raw/npz_drybean.npz",
+  "rule": "largest class vs rest",
+  "rows": 13611,
+  "features": 16,
+  "minority": 0.261,
+  "ok": true
+ },
+ {
+  "name": "npz_wine",
+  "path": "C:/Projects/q1-paper5-phase1/data_raw/npz_wine.npz",
+  "rule": "largest class vs rest",
+  "rows": 6497,
+  "features": 11,
+  "minority": 0.437,
+  "ok": true
+ },
+ {
+  "name": "npz_abalone",
+  "path": "C:/Projects/q1-paper5-phase1/data_raw/npz_abalone.npz",
+  "rule": "above median",
+  "rows": 4177,
+  "features": 8,
+  "minority": 0.498,
+  "ok": true
+ },
+ {
+  "name": "npz_airfoil",
+  "path": "C:/Projects/q1-paper5-phase1/data_raw/npz_airfoil.npz",
+  "rule": "above median",
+  "rows": 1503,
+  "features": 5,
+  "minority": 0.5,
+  "ok": true
+ },
+ {
+  "name": "npz_ccpp",
+  "path": "C:/Projects/q1-paper5-phase1/data_raw/npz_ccpp.npz",
+  "rule": "above median",
+  "rows": 9568,
+  "features": 4,
+  "minority": 0.5,
+  "ok": true
+ },
+ {
+  "name": "npz_concrete",
+  "path": "C:/Projects/q1-paper5-phase1/data_raw/npz_concrete.npz",
+  "rule": "above median",
+  "rows": 1030,
+  "features": 8,
+  "minority": 0.5,
+  "ok": true
+ },
+ {
+  "name": "npz_crime",
+  "path": "C:/Projects/q1-paper5-phase1/data_raw/npz_crime.npz",
+  "rule": "above median",
+  "rows": 1994,
+  "features": 100,
+  "minority": 0.498,
+  "ok": true
+ },
+ {
+  "name": "npz_seoulbike",
+  "path": "C:/Projects/q1-paper5-phase1/data_raw/npz_seoulbike.npz",
+  "rule": "above median",
+  "rows": 8760,
+  "features": 12,
+  "minority": 0.5,
+  "ok": true
+ },
+ {
+  "name": "npz_supercon",
+  "path": "C:/Projects/q1-paper5-phase1/data_raw/npz_supercon.npz",
+  "rule": "above median",
+  "rows": 21263,
+  "features": 81,
+  "minority": 0.496,
+  "ok": true
+ },
+ {
+  "name": "G189",
+  "path": "C:/Projects/q1-paper5-phase1/data_raw/omlG/G189.npz",
+  "rule": "above median",
+  "rows": 8192,
+  "features": 8,
+  "minority": 0.5,
+  "ok": true
+ },
+ {
+  "name": "G197",
+  "path": "C:/Projects/q1-paper5-phase1/data_raw/omlG/G197.npz",
+  "rule": "above median",
+  "rows": 8192,
+  "features": 21,
+  "minority": 0.467,
+  "ok": true
+ },
+ {
+  "name": "G198",
+  "path": "C:/Projects/q1-paper5-phase1/data_raw/omlG/G198.npz",
+  "rule": "above median",
+  "rows": 9517,
+  "features": 6,
+  "minority": 0.237,
+  "ok": true
+ },
+ {
+  "name": "G23515",
+  "path": "C:/Projects/q1-paper5-phase1/data_raw/omlG/G23515.npz",
+  "rule": "above median",
+  "rows": 10081,
+  "features": 5,
+  "minority": 0.5,
+  "ok": true
+ },
+ {
+  "name": "G503",
+  "path": "C:/Projects/q1-paper5-phase1/data_raw/omlG/G503.npz",
+  "rule": "above median",
+  "rows": 6574,
+  "features": 14,
+  "minority": 0.498,
+  "ok": true
+ },
+ {
+  "name": "G4548",
+  "path": "C:/Projects/q1-paper5-phase1/data_raw/omlG/G4548.npz",
+  "rule": "above median",
+  "rows": 28179,
+  "features": 96,
+  "minority": 0.5,
+  "ok": true
+ },
+ {
+  "name": "G43751",
+  "path": "C:/Projects/q1-paper5-phase1/data_raw/omlG/G43751.npz",
+  "rule": "above median",
+  "rows": 32686,
+  "features": 6,
+  "minority": 0.5,
+  "ok": true
+ },
+ {
+  "name": "G43752",
+  "path": "C:/Projects/q1-paper5-phase1/data_raw/omlG/G43752.npz",
+  "rule": "above median",
+  "rows": 43000,
+  "features": 8,
+  "minority": 0.488,
+  "ok": true
+ },
+ {
+  "name": "G43927",
+  "path": "C:/Projects/q1-paper5-phase1/data_raw/omlG/G43927.npz",
+  "rule": "above median",
+  "rows": 18249,
+  "features": 13,
+  "minority": 0.497,
+  "ok": true
+ },
+ {
+  "name": "G43963",
+  "path": "C:/Projects/q1-paper5-phase1/data_raw/omlG/G43963.npz",
+  "rule": "above median",
+  "rows": 28155,
+  "features": 6,
+  "minority": 0.492,
+  "ok": true
+ },
+ {
+  "name": "G44026",
+  "path": "C:/Projects/q1-paper5-phase1/data_raw/omlG/G44026.npz",
+  "rule": "above median",
+  "rows": 18063,
+  "features": 5,
+  "minority": 0.423,
+  "ok": true
+ },
+ {
+  "name": "G44039",
+  "path": "C:/Projects/q1-paper5-phase1/data_raw/omlG/G44039.npz",
+  "rule": "above median",
+  "rows": 8885,
+  "features": 62,
+  "minority": 0.497,
+  "ok": true
+ },
+ {
+  "name": "F296",
+  "path": "C:/Projects/q1-paper5-phase1/data_raw/oml/F296.npz",
+  "rule": "above median",
+  "rows": 13750,
+  "features": 40,
+  "minority": 0.47,
+  "ok": true
+ },
+ {
+  "name": "F537",
+  "path": "C:/Projects/q1-paper5-phase1/data_raw/oml/F537.npz",
+  "rule": "above median",
+  "rows": 20640,
+  "features": 8,
+  "minority": 0.5,
+  "ok": true
+ },
+ {
+  "name": "F574",
+  "path": "C:/Projects/q1-paper5-phase1/data_raw/oml/F574.npz",
+  "rule": "above median",
+  "rows": 22784,
+  "features": 16,
+  "minority": 0.498,
+  "ok": true
+ },
+ {
+  "name": "F42225",
+  "path": "C:/Projects/q1-paper5-phase1/data_raw/oml/F42225.npz",
+  "rule": "above median",
+  "rows": 43000,
+  "features": 9,
+  "minority": 0.5,
+  "ok": true
+ },
+ {
+  "name": "F42571",
+  "path": "C:/Projects/q1-paper5-phase1/data_raw/oml/F42571.npz",
+  "rule": "above median",
+  "rows": 43000,
+  "features": 130,
+  "minority": 0.5,
+  "ok": true
+ },
+ {
+  "name": "F42731",
+  "path": "C:/Projects/q1-paper5-phase1/data_raw/oml/F42731.npz",
+  "rule": "above median",
+  "rows": 21613,
+  "features": 21,
+  "minority": 0.497,
+  "ok": true
+ },
+ {
+  "name": "F44143",
+  "path": "C:/Projects/q1-paper5-phase1/data_raw/oml/F44143.npz",
+  "rule": "above median",
+  "rows": 43000,
+  "features": 9,
+  "minority": 0.493,
+  "ok": true
+ },
+ {
+  "name": "F44963",
+  "path": "C:/Projects/q1-paper5-phase1/data_raw/oml/F44963.npz",
+  "rule": "above median",
+  "rows": 43000,
+  "features": 9,
+  "minority": 0.5,
+  "ok": true
+ },
+ {
+  "name": "F44975",
+  "path": "C:/Projects/q1-paper5-phase1/data_raw/oml/F44975.npz",
+  "rule": "above median",
+  "rows": 43000,
+  "features": 48,
+  "minority": 0.5,
+  "ok": true
+ },
+ {
+  "name": "F44983",
+  "path": "C:/Projects/q1-paper5-phase1/data_raw/oml/F44983.npz",
+  "rule": "above median",
+  "rows": 13932,
+  "features": 15,
+  "minority": 0.499,
+  "ok": true
+ },
+ {
+  "name": "F44992",
+  "path": "C:/Projects/q1-paper5-phase1/data_raw/oml/F44992.npz",
+  "rule": "above median",
+  "rows": 24624,
+  "features": 39,
+  "minority": 0.499,
+  "ok": true
+ },
+ {
+  "name": "F44993",
+  "path": "C:/Projects/q1-paper5-phase1/data_raw/oml/F44993.npz",
+  "rule": "above median",
+  "rows": 22272,
+  "features": 12,
+  "minority": 0.482,
+  "ok": true
+ }
+]

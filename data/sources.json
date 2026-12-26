@@ -1,0 +1,706 @@
+{
+ "uci": {
+  "193": {
+   "name": "Cardiotocography",
+   "url": "https://archive.ics.uci.edu/static/public/193/cardiotocography.zip",
+   "page": "https://archive.ics.uci.edu/dataset/193"
+  },
+  "697": {
+   "name": "Predict Students' Dropout and Academic Success",
+   "url": "https://archive.ics.uci.edu/static/public/697/predict+students+dropout+and+academic+success.zip",
+   "page": "https://archive.ics.uci.edu/dataset/697"
+  },
+  "602": {
+   "name": "Dry Bean Dataset",
+   "url": "https://archive.ics.uci.edu/static/public/602/dry+bean+dataset.zip",
+   "page": "https://archive.ics.uci.edu/dataset/602"
+  },
+  "186": {
+   "name": "Wine Quality",
+   "url": "https://archive.ics.uci.edu/static/public/186/wine+quality.zip",
+   "page": "https://archive.ics.uci.edu/dataset/186"
+  },
+  "1": {
+   "name": "Abalone",
+   "url": "https://archive.ics.uci.edu/static/public/1/abalone.zip",
+   "page": "https://archive.ics.uci.edu/dataset/1"
+  },
+  "291": {
+   "name": "Airfoil Self-Noise",
+   "url": "https://archive.ics.uci.edu/static/public/291/airfoil+self+noise.zip",
+   "page": "https://archive.ics.uci.edu/dataset/291"
+  },
+  "294": {
+   "name": "Combined Cycle Power Plant",
+   "url": "https://archive.ics.uci.edu/static/public/294/combined+cycle+power+plant.zip",
+   "page": "https://archive.ics.uci.edu/dataset/294"
+  },
+  "165": {
+   "name": "Concrete Compressive Strength",
+   "url": "https://archive.ics.uci.edu/static/public/165/concrete+compressive+strength.zip",
+   "page": "https://archive.ics.uci.edu/dataset/165"
+  },
+  "183": {
+   "name": "Communities and Crime",
+   "url": "https://archive.ics.uci.edu/static/public/183/communities+and+crime.zip",
+   "page": "https://archive.ics.uci.edu/dataset/183"
+  },
+  "560": {
+   "name": "Seoul Bike Sharing Demand",
+   "url": "https://archive.ics.uci.edu/static/public/560/seoul+bike+sharing+demand.zip",
+   "page": "https://archive.ics.uci.edu/dataset/560"
+  },
+  "464": {
+   "name": "Superconductivty Data",
+   "url": "https://archive.ics.uci.edu/static/public/464/superconductivty+data.zip",
+   "page": "https://archive.ics.uci.edu/dataset/464"
+  },
+  "471": {
+   "name": "Electrical Grid Stability Simulated Data",
+   "url": "https://archive.ics.uci.edu/static/public/471/electrical+grid+stability+simulated+data.zip",
+   "page": "https://archive.ics.uci.edu/dataset/471"
+  },
+  "267": {
+   "name": "Banknote Authentication",
+   "url": "https://archive.ics.uci.edu/static/public/267/banknote+authentication.zip",
+   "page": "https://archive.ics.uci.edu/dataset/267"
+  },
+  "327": {
+   "name": "Phishing Websites",
+   "url": "https://archive.ics.uci.edu/static/public/327/phishing+websites.zip",
+   "page": "https://archive.ics.uci.edu/dataset/327"
+  },
+  "572": {
+   "name": "Taiwanese Bankruptcy Prediction",
+   "url": "https://archive.ics.uci.edu/static/public/572/taiwanese+bankruptcy+prediction.zip",
+   "page": "https://archive.ics.uci.edu/dataset/572"
+  },
+  "2": {
+   "name": "Adult",
+   "url": "https://archive.ics.uci.edu/static/public/2/adult.zip",
+   "page": "https://archive.ics.uci.edu/dataset/2"
+  },
+  "350": {
+   "name": "Default of Credit Card Clients",
+   "url": "https://archive.ics.uci.edu/static/public/350/default+of+credit+card+clients.zip",
+   "page": "https://archive.ics.uci.edu/dataset/350"
+  },
+  "94": {
+   "name": "Spambase",
+   "url": "https://archive.ics.uci.edu/static/public/94/spambase.zip",
+   "page": "https://archive.ics.uci.edu/dataset/94"
+  },
+  "545": {
+   "name": "Rice Cammeo and Osmancik",
+   "url": "https://archive.ics.uci.edu/static/public/545/rice+cammeo+and+osmancik.zip",
+   "page": "https://archive.ics.uci.edu/dataset/545"
+  },
+  "254": {
+   "name": "QSAR biodegradation",
+   "url": "https://archive.ics.uci.edu/static/public/254/qsar+biodegradation.zip",
+   "page": "https://archive.ics.uci.edu/dataset/254"
+  },
+  "159": {
+   "name": "MAGIC Gamma Telescope",
+   "url": "https://archive.ics.uci.edu/static/public/159/magic+gamma+telescope.zip",
+   "page": "https://archive.ics.uci.edu/dataset/159"
+  },
+  "144": {
+   "name": "Statlog German Credit Data",
+   "url": "https://archive.ics.uci.edu/static/public/144/statlog+german+credit+data.zip",
+   "page": "https://archive.ics.uci.edu/dataset/144"
+  },
+  "372": {
+   "name": "HTRU2",
+   "url": "https://archive.ics.uci.edu/static/public/372/htru2.zip",
+   "page": "https://archive.ics.uci.edu/dataset/372"
+  },
+  "468": {
+   "name": "Online Shoppers Purchasing Intention Dataset",
+   "url": "https://archive.ics.uci.edu/static/public/468/online+shoppers+purchasing+intention+dataset.zip",
+   "page": "https://archive.ics.uci.edu/dataset/468"
+  }
+ },
+ "aslib": {
+  "name": "ASP-POTASSCO",
+  "page": "https://github.com/coseal/aslib_data",
+  "files": {
+   "feature_values.arff": "https://raw.githubusercontent.com/coseal/aslib_data/master/ASP-POTASSCO/feature_values.arff",
+   "algorithm_runs.arff": "https://raw.githubusercontent.com/coseal/aslib_data/master/ASP-POTASSCO/algorithm_runs.arff"
+  }
+ },
+ "openml": {
+  "F1169": {
+   "name": "airlines",
+   "folder": "oml",
+   "target": "Delay",
+   "drop": [],
+   "url": "https://openml.org/data/v1/download/66526/airlines.arff",
+   "page": "https://www.openml.org/d/1169"
+  },
+  "F1486": {
+   "name": "nomao",
+   "folder": "oml",
+   "target": "Class",
+   "drop": [],
+   "url": "https://openml.org/data/v1/download/1592278/nomao.arff",
+   "page": "https://www.openml.org/d/1486"
+  },
+  "F151": {
+   "name": "electricity",
+   "folder": "oml",
+   "target": "class",
+   "drop": [],
+   "url": "https://openml.org/data/v1/download/2419/electricity.arff",
+   "page": "https://www.openml.org/d/151"
+  },
+  "F23512": {
+   "name": "higgs",
+   "folder": "oml",
+   "target": "class",
+   "drop": [],
+   "url": "https://openml.org/data/v1/download/2063675/higgs.arff",
+   "page": "https://www.openml.org/d/23512"
+  },
+  "F23517": {
+   "name": "numerai28.6",
+   "folder": "oml",
+   "target": "attribute_21",
+   "drop": [],
+   "url": "https://openml.org/data/v1/download/2160285/numerai28.6.arff",
+   "page": "https://www.openml.org/d/23517"
+  },
+  "F296": {
+   "name": "Ailerons",
+   "folder": "oml",
+   "target": "goal",
+   "drop": [],
+   "url": "https://openml.org/data/v1/download/52060/Ailerons.arff",
+   "page": "https://www.openml.org/d/296"
+  },
+  "F41150": {
+   "name": "MiniBooNE",
+   "folder": "oml",
+   "target": "signal",
+   "drop": [],
+   "url": "https://openml.org/data/v1/download/19335523/MiniBooNE.arff",
+   "page": "https://www.openml.org/d/41150"
+  },
+  "F41162": {
+   "name": "kick",
+   "folder": "oml",
+   "target": "IsBadBuy",
+   "drop": [
+    "RefId"
+   ],
+   "url": "https://openml.org/data/v1/download/19335679/kick.arff",
+   "page": "https://www.openml.org/d/41162"
+  },
+  "F41166": {
+   "name": "volkert",
+   "folder": "oml",
+   "target": "class",
+   "drop": [],
+   "url": "https://openml.org/data/v1/download/19335689/volkert.arff",
+   "page": "https://www.openml.org/d/41166"
+  },
+  "F41168": {
+   "name": "jannis",
+   "folder": "oml",
+   "target": "class",
+   "drop": [],
+   "url": "https://openml.org/data/v1/download/19335691/jannis.arff",
+   "page": "https://www.openml.org/d/41168"
+  },
+  "F4135": {
+   "name": "Amazon_employee_access",
+   "folder": "oml",
+   "target": "target",
+   "drop": [],
+   "url": "https://openml.org/data/v1/download/1681098/Amazon_employee_access.arff",
+   "page": "https://www.openml.org/d/4135"
+  },
+  "F42225": {
+   "name": "diamonds",
+   "folder": "oml",
+   "target": "price",
+   "drop": [],
+   "url": "https://openml.org/data/v1/download/21792853/diamonds.arff",
+   "page": "https://www.openml.org/d/42225"
+  },
+  "F42571": {
+   "name": "Allstate_Claims_Severity",
+   "folder": "oml",
+   "target": "loss",
+   "drop": [
+    "id"
+   ],
+   "url": "https://openml.org/data/v1/download/21854647/Allstate_Claims_Severity.arff",
+   "page": "https://www.openml.org/d/42571"
+  },
+  "F42731": {
+   "name": "house_sales",
+   "folder": "oml",
+   "target": "price",
+   "drop": [
+    "id"
+   ],
+   "url": "https://openml.org/data/v1/download/22044765/house_sales.arff",
+   "page": "https://www.openml.org/d/42731"
+  },
+  "F42734": {
+   "name": "okcupid-stem",
+   "folder": "oml",
+   "target": "job",
+   "drop": [],
+   "url": "https://openml.org/data/v1/download/22044770/okcupid-stem.arff",
+   "page": "https://www.openml.org/d/42734"
+  },
+  "F44143": {
+   "name": "nyc-taxi-green-dec-2016",
+   "folder": "oml",
+   "target": "tipamount",
+   "drop": [],
+   "url": "https://openml.org/data/v1/download/22103268/nyc-taxi-green-dec-2016.arff",
+   "page": "https://www.openml.org/d/44143"
+  },
+  "F44963": {
+   "name": "physiochemical_protein",
+   "folder": "oml",
+   "target": "RMSD",
+   "drop": [],
+   "url": "https://openml.org/data/v1/download/22111827/physiochemical_protein.arff",
+   "page": "https://www.openml.org/d/44963"
+  },
+  "F44975": {
+   "name": "wave_energy",
+   "folder": "oml",
+   "target": "energy_total",
+   "drop": [
+    "energy_mean"
+   ],
+   "url": "https://openml.org/data/v1/download/22111839/wave_energy.arff",
+   "page": "https://www.openml.org/d/44975"
+  },
+  "F44983": {
+   "name": "miami_housing",
+   "folder": "oml",
+   "target": "SALE_PRC",
+   "drop": [
+    "PARCELNO"
+   ],
+   "url": "https://openml.org/data/v1/download/22111847/miami_housing.arff",
+   "page": "https://www.openml.org/d/44983"
+  },
+  "F44992": {
+   "name": "fps_benchmark",
+   "folder": "oml",
+   "target": "FPS",
+   "drop": [],
+   "url": "https://openml.org/data/v1/download/22111856/fps_benchmark.arff",
+   "page": "https://www.openml.org/d/44992"
+  },
+  "F44993": {
+   "name": "health_insurance",
+   "folder": "oml",
+   "target": "whrswk",
+   "drop": [],
+   "url": "https://openml.org/data/v1/download/22111857/health_insurance.arff",
+   "page": "https://www.openml.org/d/44993"
+  },
+  "F45035": {
+   "name": "albert",
+   "folder": "oml",
+   "target": "class",
+   "drop": [],
+   "url": "https://openml.org/data/v1/download/22111925/albert.arff",
+   "page": "https://www.openml.org/d/45035"
+  },
+  "F45038": {
+   "name": "road-safety",
+   "folder": "oml",
+   "target": "SexofDriver",
+   "drop": [],
+   "url": "https://openml.org/data/v1/download/22111928/road-safety.arff",
+   "page": "https://www.openml.org/d/45038"
+  },
+  "F537": {
+   "name": "houses",
+   "folder": "oml",
+   "target": "median_house_value",
+   "drop": [],
+   "url": "https://openml.org/data/v1/download/52649/houses.arff",
+   "page": "https://www.openml.org/d/537"
+  },
+  "F574": {
+   "name": "house_16H",
+   "folder": "oml",
+   "target": "price",
+   "drop": [],
+   "url": "https://openml.org/data/v1/download/52752/house_16H.arff",
+   "page": "https://www.openml.org/d/574"
+  },
+  "F722": {
+   "name": "pol",
+   "folder": "oml",
+   "target": "binaryClass",
+   "drop": [],
+   "url": "https://openml.org/data/v1/download/53256/pol.arff",
+   "page": "https://www.openml.org/d/722"
+  },
+  "F846": {
+   "name": "elevators",
+   "folder": "oml",
+   "target": "binaryClass",
+   "drop": [],
+   "url": "https://openml.org/data/v1/download/53380/elevators.arff",
+   "page": "https://www.openml.org/d/846"
+  },
+  "G1044": {
+   "name": "eye_movements",
+   "folder": "omlG",
+   "target": "label",
+   "drop": [
+    "lineNo"
+   ],
+   "url": "https://openml.org/data/v1/download/53927/eye_movements.arff",
+   "page": "https://www.openml.org/d/1044"
+  },
+  "G1046": {
+   "name": "mozilla4",
+   "folder": "omlG",
+   "target": "state",
+   "drop": [
+    "id"
+   ],
+   "url": "https://openml.org/data/v1/download/53929/mozilla4.arff",
+   "page": "https://www.openml.org/d/1046"
+  },
+  "G1217": {
+   "name": "Click_prediction_small",
+   "folder": "omlG",
+   "target": "click",
+   "drop": [],
+   "url": "https://openml.org/data/v1/download/183039/Click_prediction_small.arff",
+   "page": "https://www.openml.org/d/1217"
+  },
+  "G1475": {
+   "name": "first-order-theorem-proving",
+   "folder": "omlG",
+   "target": "Class",
+   "drop": [],
+   "url": "https://openml.org/data/v1/download/1587932/first-order-theorem-proving.arff",
+   "page": "https://www.openml.org/d/1475"
+  },
+  "G1489": {
+   "name": "phoneme",
+   "folder": "omlG",
+   "target": "Class",
+   "drop": [],
+   "url": "https://openml.org/data/v1/download/1592281/phoneme.arff",
+   "page": "https://www.openml.org/d/1489"
+  },
+  "G1497": {
+   "name": "wall-robot-navigation",
+   "folder": "omlG",
+   "target": "Class",
+   "drop": [],
+   "url": "https://openml.org/data/v1/download/1592289/wall-robot-navigation.arff",
+   "page": "https://www.openml.org/d/1497"
+  },
+  "G189": {
+   "name": "kin8nm",
+   "folder": "omlG",
+   "target": "y",
+   "drop": [],
+   "url": "https://openml.org/data/v1/download/3626/kin8nm.arff",
+   "page": "https://www.openml.org/d/189"
+  },
+  "G197": {
+   "name": "cpu_act",
+   "folder": "omlG",
+   "target": "usr",
+   "drop": [],
+   "url": "https://openml.org/data/v1/download/3634/cpu_act.arff",
+   "page": "https://www.openml.org/d/197"
+  },
+  "G198": {
+   "name": "delta_elevators",
+   "folder": "omlG",
+   "target": "Se",
+   "drop": [],
+   "url": "https://openml.org/data/v1/download/52348/delta_elevators.arff",
+   "page": "https://www.openml.org/d/198"
+  },
+  "G23515": {
+   "name": "sulfur",
+   "folder": "omlG",
+   "target": "y1",
+   "drop": [
+    "y2"
+   ],
+   "url": "https://openml.org/data/v1/download/2095629/sulfur.arff",
+   "page": "https://www.openml.org/d/23515"
+  },
+  "G298": {
+   "name": "coil2000",
+   "folder": "omlG",
+   "target": "CARAVAN",
+   "drop": [],
+   "url": "https://openml.org/data/v1/download/52199/coil2000.arff",
+   "page": "https://www.openml.org/d/298"
+  },
+  "G310": {
+   "name": "mammography",
+   "folder": "omlG",
+   "target": "class",
+   "drop": [],
+   "url": "https://openml.org/data/v1/download/52214/mammography.arff",
+   "page": "https://www.openml.org/d/310"
+  },
+  "G40672": {
+   "name": "fars",
+   "folder": "omlG",
+   "target": "class",
+   "drop": [],
+   "url": "https://openml.org/data/v1/download/4965247/fars.arff",
+   "page": "https://www.openml.org/d/40672"
+  },
+  "G40922": {
+   "name": "Run_or_walk_information",
+   "folder": "omlG",
+   "target": "activity",
+   "drop": [],
+   "url": "https://openml.org/data/v1/download/16788738/Run_or_walk_information.arff",
+   "page": "https://www.openml.org/d/40922"
+  },
+  "G41027": {
+   "name": "jungle_chess_2pcs_raw_endgame_complete",
+   "folder": "omlG",
+   "target": "class",
+   "drop": [],
+   "url": "https://openml.org/data/v1/download/18631418/jungle_chess_2pcs_raw_endgame_complete.arff",
+   "page": "https://www.openml.org/d/41027"
+  },
+  "G41146": {
+   "name": "sylvine",
+   "folder": "omlG",
+   "target": "class",
+   "drop": [],
+   "url": "https://openml.org/data/v1/download/19335519/sylvine.arff",
+   "page": "https://www.openml.org/d/41146"
+  },
+  "G41169": {
+   "name": "helena",
+   "folder": "omlG",
+   "target": "class",
+   "drop": [],
+   "url": "https://openml.org/data/v1/download/19335692/helena.arff",
+   "page": "https://www.openml.org/d/41169"
+  },
+  "G42932": {
+   "name": "avila",
+   "folder": "omlG",
+   "target": "10",
+   "drop": [
+    "train",
+    "test"
+   ],
+   "url": "https://openml.org/data/v1/download/22045581/avila.arff",
+   "page": "https://www.openml.org/d/42932"
+  },
+  "G43430": {
+   "name": "CSGO-Round-Winner-Classification",
+   "folder": "omlG",
+   "target": "round_winner",
+   "drop": [],
+   "url": "https://openml.org/data/v1/download/22102255/CSGO-Round-Winner-Classification.arff",
+   "page": "https://www.openml.org/d/43430"
+  },
+  "G43439": {
+   "name": "Medical-Appointment-No-Shows",
+   "folder": "omlG",
+   "target": "No-show",
+   "drop": [
+    "PatientId",
+    "AppointmentID"
+   ],
+   "url": "https://openml.org/data/v1/download/22102264/Medical-Appointment-No-Shows.arff",
+   "page": "https://www.openml.org/d/43439"
+  },
+  "G43455": {
+   "name": "Sloan-Digital-Sky-Survey-DR16",
+   "folder": "omlG",
+   "target": "class",
+   "drop": [
+    "objid",
+    "specobjid"
+   ],
+   "url": "https://openml.org/data/v1/download/22102280/Sloan-Digital-Sky-Survey-DR16.arff",
+   "page": "https://www.openml.org/d/43455"
+  },
+  "G43635": {
+   "name": "League-of-Legends-Diamond-Games-(First-15-Minutes)",
+   "folder": "omlG",
+   "target": "blue_win",
+   "drop": [
+    "Unnamed:_0",
+    "matchId"
+   ],
+   "url": "https://openml.org/data/v1/download/22102460/League-of-Legends-Diamond-Games-(First-15-Minutes).arff",
+   "page": "https://www.openml.org/d/43635"
+  },
+  "G43751": {
+   "name": "Solar-Radiation-Prediction",
+   "folder": "omlG",
+   "target": "Radiation",
+   "drop": [
+    "UNIXTime",
+    "Data",
+    "TimeSunRise",
+    "TimeSunSet"
+   ],
+   "url": "https://openml.org/data/v1/download/22102576/Solar-Radiation-Prediction.arff",
+   "page": "https://www.openml.org/d/43751"
+  },
+  "G43752": {
+   "name": "Crowdedness-at-the-Campus-Gym",
+   "folder": "omlG",
+   "target": "number_people",
+   "drop": [
+    "date",
+    "timestamp"
+   ],
+   "url": "https://openml.org/data/v1/download/22102577/Crowdedness-at-the-Campus-Gym.arff",
+   "page": "https://www.openml.org/d/43752"
+  },
+  "G43889": {
+   "name": "law-school-admission-bianry",
+   "folder": "omlG",
+   "target": "ugpagt3",
+   "drop": [],
+   "url": "https://openml.org/data/v1/download/22102797/law-school-admission-bianry.arff",
+   "page": "https://www.openml.org/d/43889"
+  },
+  "G43927": {
+   "name": "avocado_sales",
+   "folder": "omlG",
+   "target": "AveragePrice",
+   "drop": [],
+   "url": "https://openml.org/data/v1/download/22102975/avocado_sales.arff",
+   "page": "https://www.openml.org/d/43927"
+  },
+  "G43947": {
+   "name": "KDDCup09_upselling",
+   "folder": "omlG",
+   "target": "UPSELLING",
+   "drop": [],
+   "url": "https://openml.org/data/v1/download/22103033/KDDCup09_upselling.arff",
+   "page": "https://www.openml.org/d/43947"
+  },
+  "G43963": {
+   "name": "CPS1988",
+   "folder": "omlG",
+   "target": "wage",
+   "drop": [],
+   "url": "https://openml.org/data/v1/download/22103051/CPS1988.arff",
+   "page": "https://www.openml.org/d/43963"
+  },
+  "G44026": {
+   "name": "fifa",
+   "folder": "omlG",
+   "target": "wage_eur",
+   "drop": [],
+   "url": "https://openml.org/data/v1/download/22103114/fifa.arff",
+   "page": "https://www.openml.org/d/44026"
+  },
+  "G44039": {
+   "name": "yprop_4_1",
+   "folder": "omlG",
+   "target": "oz252",
+   "drop": [],
+   "url": "https://openml.org/data/v1/download/22103127/yprop_4_1.arff",
+   "page": "https://www.openml.org/d/44039"
+  },
+  "G44052": {
+   "name": "compass",
+   "folder": "omlG",
+   "target": "is_recid",
+   "drop": [
+    "decile_score.1",
+    "v_decile_score"
+   ],
+   "url": "https://openml.org/data/v1/download/22103148/compass.arff",
+   "page": "https://www.openml.org/d/44052"
+  },
+  "G44231": {
+   "name": "mobile_churn",
+   "folder": "omlG",
+   "target": "churn",
+   "drop": [
+    "user_account_id"
+   ],
+   "url": "https://openml.org/data/v1/download/22106816/mobile_churn.arff",
+   "page": "https://www.openml.org/d/44231"
+  },
+  "G45023": {
+   "name": "heloc",
+   "folder": "omlG",
+   "target": "RiskPerformance",
+   "drop": [],
+   "url": "https://openml.org/data/v1/download/22111909/heloc.arff",
+   "page": "https://www.openml.org/d/45023"
+  },
+  "G45037": {
+   "name": "BitcoinHeist_Ransomware",
+   "folder": "omlG",
+   "target": "label",
+   "drop": [],
+   "url": "https://openml.org/data/v1/download/22111927/BitcoinHeist_Ransomware.arff",
+   "page": "https://www.openml.org/d/45037"
+  },
+  "G45062": {
+   "name": "shrutime",
+   "folder": "omlG",
+   "target": "class",
+   "drop": [],
+   "url": "https://openml.org/data/v1/download/22112020/shrutime.arff",
+   "page": "https://www.openml.org/d/45062"
+  },
+  "G45074": {
+   "name": "Shipping",
+   "folder": "omlG",
+   "target": "class",
+   "drop": [],
+   "url": "https://openml.org/data/v1/download/22112032/Shipping.arff",
+   "page": "https://www.openml.org/d/45074"
+  },
+  "G4548": {
+   "name": "BuzzinsocialmediaTomsHardware",
+   "folder": "omlG",
+   "target": "ASNAC_7",
+   "drop": [],
+   "url": "https://openml.org/data/v1/download/1798811/BuzzinsocialmediaTomsHardware.arff",
+   "page": "https://www.openml.org/d/4548"
+  },
+  "G503": {
+   "name": "wind",
+   "folder": "omlG",
+   "target": "MAL",
+   "drop": [],
+   "url": "https://openml.org/data/v1/download/52615/wind.arff",
+   "page": "https://www.openml.org/d/503"
+  }
+ },
+ "real": {
+  "allenoise/LICENSE": "https://raw.githubusercontent.com/allegro/AlleNoise/main/LICENSE",
+  "allenoise/README.md": "https://raw.githubusercontent.com/allegro/AlleNoise/main/README.md",
+  "allenoise/category_mapping.csv": "https://raw.githubusercontent.com/allegro/AlleNoise/main/allenoise/category_mapping.csv",
+  "allenoise/full_dataset.csv": "https://raw.githubusercontent.com/allegro/AlleNoise/main/allenoise/full_dataset.csv",
+  "cifar10/cifar-10-python.tar.gz": "https://www.cs.toronto.edu/~kriz/cifar-10-python.tar.gz",
+  "cifar10n/CIFAR-10_human.pt": "https://raw.githubusercontent.com/UCSC-REAL/cifar-10-100n/main/data/CIFAR-10_human.pt",
+  "cifar10n/LICENSE.md": "https://raw.githubusercontent.com/UCSC-REAL/cifar-10-100n/main/LICENSE.md",
+  "cifar10n/README.md": "https://raw.githubusercontent.com/UCSC-REAL/cifar-10-100n/main/README.md",
+  "resnet18/resnet18-f37072fd.pth": "https://download.pytorch.org/models/resnet18-f37072fd.pth"
+ }
+}

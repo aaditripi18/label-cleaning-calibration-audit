@@ -1,0 +1,13 @@
+__pycache__/
+logs/
+cache/
+C:/
+catboost_info/
+data_real/*
+!data_real/SHA256SUMS.txt
+results/study/*/
+results/gateTEST.csv
+results/gateDEV2.csv
+results/feasDEV_*.csv
+analysis/tables/
+analysis/figures/
