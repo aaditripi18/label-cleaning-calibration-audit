@@ -11,3 +11,7 @@ results/gateDEV2.csv
 results/feasDEV_*.csv
 analysis/tables/
 analysis/figures/
+data_ext/
+results/ext/*/
+!results/ext/archives/
+!results/ext/summary/

@@ -38,14 +38,22 @@ def T2():
     ['H8','H4 holds for real errors','Correlation 0.5, *p* < 0.001',f'{C[0]:.2f}, *p* = {pv(C[1])}',ok('H8')],
     ['H9','On real errors, the repair beats the four rivals of H5','75% of 30 tasks each, *p* < 0.001',f'{q["raw"][0]}, {q["cl"][0]}, {q["tuned"][0]} and {q["caltuned"][0]} of 30, *p* = {mx(q)}',ok('H9')]]
 MS=['clean','prop','stack','cl+platt','caltuned','tuned','raw+platt','irbl','rates','cl+iso','raw','random','lwcal','enn','cl','relabel','margin','half']
+from effects import eff
+ci=lambda e,d=1:neg(f"{e['gain']:.{d}f} [{e['lo']:.{d}f}, {e['hi']:.{d}f}]").replace('−0.0','0.0')
 def T3():
-    X={v:P(FR,v).mean() for v in('ll','brier','ece','cost','acc','auc')};o=[['Method','Log loss','Worse','Brier','ECE, %','Cost','Accuracy, %','AUC']]
+    X={v:P(FR,v).mean() for v in('ll','brier','ece','cost','acc','auc')};o=[['Method','Log loss','Change, % [95% CI]','Worse','Brier','ECE, %','Cost','Acc., %','AUC']]
+    def ch(m):
+        a=100*(t[m]/t.raw-1);from effects import boot;l,h=boot(a);return neg(f'{a.median():+.1f} [{l:.1f}, {h:.1f}]').replace('−0.0 ','0.0 ')
     for m in MS:
-        c=[LAB[m],f'{X["ll"][m]:.3f}','–' if m=='raw' else str(W(t,'raw',m)[0]),f'{X["brier"][m]:.3f}',f'{100*X["ece"][m]:.1f}',f'{X["cost"][m]:.4f}',f'{100*X["acc"][m]:.1f}',f'{X["auc"][m]:.3f}'];o.append([f'**{x}**' for x in c] if m=='prop' else c)
+        c=[LAB[m],f'{X["ll"][m]:.3f}','–' if m=='raw' else ch(m),'–' if m=='raw' else str(W(t,'raw',m)[0]),f'{X["brier"][m]:.3f}',f'{100*X["ece"][m]:.1f}',f'{X["cost"][m]:.4f}',f'{100*X["acc"][m]:.1f}',f'{X["auc"][m]:.3f}'];o.append([f'**{x}**' for x in c] if m=='prop' else c)
+    return o
+def effrows(t,B,lab,a='prop',p=None):
+    o=[]
+    for m in B:e=eff(t[a],t[m]);o.append([lab(m),str(e['wins']),ci(e),neg(f"{e['hl']:.1f}"),neg(f"{e['rb']:.2f}"),pv(p[m][1] if p else e['p'])])
     return o
 def T4():
-    o=[['Rival','Wins','Gain','*p*','Wins','Gain','*p*','Wins','Gain','*p*']];X=[RV(q) for q in(t,u,T)]
-    for m in H5+H6:o.append([LAB[m]]+[c for x in X for c in(str(x[m][0]),neg(f'{x[m][2]:.1f}'),pv(x[m][1]))])
+    o=[['Rival','Wins','Gain, % [95% CI]','HL, %','*r*','*p*']]
+    for q,l in((t,'Main study, 36 datasets'),(u,'Replication, 36 datasets'),(T,'Real annotation errors, 30 tasks')):o+=[[f'*{l}*']+['']*5]+effrows(q,H5+H6,lambda m:LAB[m],p=RV(q))
     return o
 def T5():
     I={s:T.index[T.index.str.startswith(s)] for s in('alle','cifar')};q=lambda s,v='ll':P(RE,v).loc[I[s]];c=RE[RE.m=='cl'];o=[['Quantity','AlleNoise (25 tasks)','CIFAR-10N (5 tasks)']];add=lambda l,f:o.append([l]+[f(s) for s in I])
@@ -88,6 +96,17 @@ def B2():
     q=json.load(open(c));return [['Dataset','Source','Rows','Features','Smaller class, %','Bayes error, %']]+[[nice(s),src(s),f'{q[s][0]:,}',str(q[s][1]),f'{100*q[s][2]:.0f}',f'{100*AT[s]:.1f}'] for s in sorted(AT.index,key=lambda s:nice(s).lower())]
 CF=['airplane','automobile','bird','cat','deer','dog','frog','horse','ship','truck'];RJ=json.load(open('study/REAL.json'));RN={}
 for o_ in RJ:RN[o_['name']]=f"A{int(o_['name'][4:])+1}" if o_['src']=='allenoise' else f"I{int(o_['name'][5:])+1}"
+NX={'kr-vs-kp':'King-rook against king-pawn','mushroom':'Mushroom','sick':'Thyroid disease (sick)','jm1':'Software defects JM1','kc1':'Software defects KC1','musk':'Musk','bank-marketing':'Bank marketing','eeg-eye-state':'EEG eye state','ozone-level-8hr':'Ozone level, 8 hours','SpeedDating':'Speed dating','churn':'Churn','wilt':'Wilt','telco-customer-churn':'Telecom customer churn','compas-two-years':'COMPAS, two years','seismic-bumps':'Seismic bumps','HMEQ_Data':'Home equity loans','Give-Me-Some-Credit-Sample':'Give Me Some Credit','Support2':'SUPPORT2','Phishing_Legitimate_full':'Phishing or legitimate','Employee':'Employee','in_vehicle_coupon_recommendation':'Vehicle coupon','Marketing_Campaign':'Marketing campaign','polish_companies_bankruptcy':'Polish bankruptcy','Pumpkin_Seeds':'Pumpkin seeds','NATICUSdroid':'NATICUSdroid','cmc':'Contraceptive method','optdigits':'Optical digits','pendigits':'Pen digits','segment':'Image segmentation','satimage':'Satellite image','dna':'DNA','steel-plates-fault':'Steel plates faults'}
+def B4():
+    X=json.load(open('study/ext/EXT.json'));H=pd.read_csv('results/ext/summary/hygiene.csv').set_index('set');o=[['Dataset','Source','Classes','Rows','Features','Smallest class, %','Bayes error, %','Repeated test rows, %']]
+    nm=lambda d:'HR job change' if d['title'].startswith('HR_Analytics') else NX.get(d['title']) or next((v for k,v in NX.items() if d['title'].startswith(k[:20])),d['title'])
+    for k,l in(('binary','Natural binary'),('multiclass','Natural multiclass')):
+        o.append([f'*{l}*']+['']*7)
+        for d in sorted(X[k],key=lambda d:nm(d).lower()):
+            h=H.loc[d['name']];o.append([nm(d),f"OpenML {d['did']}" if str(d.get('did') or '').isdigit() else 'UCI '+{'Anuran calls':'406','Gas sensor drift':'224','Gesture phase':'302'}[d['title']],str(d['classes']),f"{d['rows']:,}",str(d['features']),f"{100*round(d['minority']*d['rows'])/d['rows']:.1f}",'–' if h.m!=h.m else f'{100*h.m:.1f}',f'{100*h.dup_test:.1f}'])
+    return o
+def A1():
+    C=json.load(open('analysis/clip.json'));return [['Noise rate','Probability error','Log loss, clipped at 0.01','Log loss, clipped at 0.001','Log loss, clipped at 0.0001']]+[[f'{100*float(k):.0f}%']+[f'{100*v[c]:.1f}' for c in('abs','0.01','0.001','0.0001')] for k,v in C.items()]
 def B3():
     s=lambda x:x.split(' > ')[-1];return [['Task','Classes','Rows','Wrong, %','Bayes error, %']]+[[RN[o['name']],(f"{s(o['a'])} / {s(o['b'])}" if o['src']=='allenoise' else f"CIFAR-10N: {CF[o['a']]} / {CF[o['b']]}"),f"{o['rows']:,}",f"{100*o['wrong']:.1f}",f"{100*AR[o['name']]:.1f}"] for o in RJ]
 KC=['raw','cl','tuned','caltuned','raw+platt','cl+platt','lwcal','stack','rates','irbl','prop','clean'];KN=['Raw','CL','Tuned','T-cal','R+P','C+P','LWCal','Stack','Rates','IRBL','Ours','True']
@@ -108,8 +127,8 @@ def C5():
         for k,l in L.items():F=FR[FR[c]==k];q=P(F);a=W(q,'raw','cl');b=rivals(q,['stack'])['stack'];o.append([l,str(a[0]),neg(f'{a[2]:+.1f}'),neg(f'{dacc(F):+.2f}'),str(b[0]),f'{b[2]:.1f}'])
     return o
 FW=[3.0]+[1.08]*12
-TAB=dict(T2=(T2,[1.0,5.2,3.7,3.7,2.4],8.5),T3=(T3,[4.9,1.6,1.4,1.5,1.5,1.6,2.0,1.5],8.5),T4=(T4,[3.7,1.0,1.0,2.1,1.0,1.0,2.1,1.0,1.1,2.0],8),T5=(T5,[8.4,3.8,3.8],9),T6=(T6,[5.2,2.6]+[1.35]*6,8.5),T7=(T7,[8.4,3.8,3.8],9),T8=(T8,[5.6,2.1,1.8,2.3,1.9,2.3],9),
- B1=(B1,[4.6,2.7,1.2,1.7,1.7,2.1,2.0],8.5),B2=(B2,[4.8,2.8,1.9,1.9,2.4,2.2],8.5),B3=(B3,[1.2,9.6,1.6,1.7,1.9],8.5),C1=(lambda:full(t,nice),FW,7.5),C2=(lambda:full(T,lambda s:RN[s],'Task'),[1.6]+[1.2]*12,7.5),C3=(lambda:full(u,nice),FW,7.5),C4=(C4,[2.6,3.2,1.6,2.4,1.8,2.2,2.2],9),C5=(C5,[4.6,2.0,2.2,2.4,2.0,2.0],9),C6=(C6,[5.5,1.9,1.7,1.9,1.8,1.6,1.6],8.5))
+TAB=dict(T2=(T2,[1.0,5.2,3.7,3.7,2.4],8.5),T3=(T3,[4.4,1.4,3.2,1.2,1.3,1.4,1.4,1.5,1.2],8.5),T4=(T4,[5.2,1.3,3.7,1.6,1.4,2.8],8),T5=(T5,[8.4,3.8,3.8],9),T6=(T6,[5.2,2.6]+[1.35]*6,8.5),T7=(T7,[8.4,3.8,3.8],9),T8=(T8,[5.6,2.1,1.8,2.3,1.9,2.3],9),
+ A1=(A1,[3]*5,8.5),B4=(B4,[2]*8,8),B1=(B1,[4.6,2.7,1.2,1.7,1.7,2.1,2.0],8.5),B2=(B2,[4.8,2.8,1.9,1.9,2.4,2.2],8.5),B3=(B3,[1.2,9.6,1.6,1.7,1.9],8.5),C1=(lambda:full(t,nice),FW,7.5),C2=(lambda:full(T,lambda s:RN[s],'Task'),[1.6]+[1.2]*12,7.5),C3=(lambda:full(u,nice),FW,7.5),C4=(C4,[2.6,3.2,1.6,2.4,1.8,2.2,2.2],9),C5=(C5,[4.6,2.0,2.2,2.4,2.0,2.0],9),C6=(C6,[5.5,1.9,1.7,1.9,1.8,1.6,1.6],8.5))
 if __name__=='__main__':
     os.makedirs('analysis/tables',exist_ok=True);clean=lambda c:re.sub(r'\^|\*','',c)
     for k,v in TAB.items():

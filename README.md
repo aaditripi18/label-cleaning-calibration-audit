@@ -25,6 +25,21 @@ On real errors an existing method, importance reweighting (IRBL), was better tha
 
 The title of the paper was changed after these results were known. `PROTOCOL.md` is unchanged and carries the earlier title.
 
+## Exploratory extensions (version 1.1.0)
+
+These 6,750 runs were planned after the results above were known (`study/ext/PLAN.md`). They carry no verdicts and change none. The 15 locked files are the same as in version 1.0.0.
+
+| Question | Result |
+|---|---|
+| 26 new natural binary datasets | The repair beats each of its ten rivals on 25 or 26 of them. Median gain over stacking 2.9%. |
+| Multiclass data | The repair **does not beat stacking**: better on 5 of 10 natural datasets, worse on 3 of 4 image problems |
+| Why IRBL wins on AlleNoise | The sellers' errors are systematic, and the model learns 80% of them as if they were true |
+| Error model with all features | Beats IRBL on 25 of 25 AlleNoise tasks, but is worse than the fixed error model on 25 of 26 natural datasets |
+| Wrong answers in the audit | About 2.5% are tolerated |
+| Other detectors | Deletion does about the same harm with each of them |
+
+CatBoost was not used in these runs, because its library could no longer be loaded on the study computer. CIFAR-100N comes from the same project as CIFAR-10N and is only partly independent.
+
 ## Contents
 
 | Path | Content |
@@ -33,8 +48,9 @@ The title of the paper was changed after these results were known. `PROTOCOL.md`
 | `study/HASHES.txt`, `study/LOCK_TIME.txt` | SHA-256 of the 15 locked files, and the time of the lock |
 | `study/` | Study code, task list, verdict script (`judge.py`) and later breakdowns (`report*.py`) |
 | `pilot/` | Method code used by the study, dataset lists, and the criteria and verdict of the early run |
+| `study/ext/` | Plan, code, dataset lists and hashes of the exploratory extensions |
 | `data/` | Scripts that download the source data and rebuild the tables |
-| `results/archives/` | Per-run results, packed |
+| `results/archives/`, `results/ext/archives/` | Per-run results of the study and of the extensions, packed |
 | `results/study/` | Verdicts, estimated Bayes errors, breakdowns, and hashes of all result files |
 | `analysis/` | Tables and figures of the paper, and the numerical check of the theory |
 
@@ -51,7 +67,11 @@ python study/check_hashes.py
 python study/judge.py
 python analysis/tables.py
 python analysis/figures.py
+python analysis/ext_tables.py
+python analysis/ext_figures.py
 python analysis/theory_numeric.py
+python analysis/theory_clip.py
+python analysis/theory_check2.py
 ```
 
 `judge.py` prints the same text as `results/study/verdict.txt`. It stops if a locked file has changed or a run is missing. The figures use Arial and fall back to another font where it is not installed.
@@ -77,9 +97,19 @@ The locked dataset lists contain absolute paths to `C:/Projects/q1-paper5-phase1
 
 `data/CONTENT_SHA256.txt` holds a hash of the features and target of each table, and `get_tables.py` compares its output with it. With the package versions in `study/requirements.txt` all 90 tables match. Other pandas versions may read a few decimals differently in the last digits (`bankruptcy` and `supercon` with pandas 3.0.6, relative difference below 1e-12). The hashes in `study/DATA_SHA256.txt` cover the original files, which also contain time stamps, so rebuilt files will not match those.
 
+To repeat the extensions, run the steps above first, then:
+
+```
+python data/get_ext.py
+python study/ext/cifar100_features.py
+python study/ext/hygiene.py
+python study/ext/ext.py NATB,CALIB,HUMAN,EM,DET,AUD,HAUD,MC 12
+python study/ext/ext.py COST 1
+```
+
 ## Data
 
-No source data are copied here. `data/sources.json` lists the address of every dataset: 24 from the UCI Machine Learning Repository, 65 from OpenML, one from ASlib, and AlleNoise (MIT), CIFAR-10N (CC BY-NC 4.0) and CIFAR-10. Each has its own terms of use.
+No source data are copied here. `data/sources.json` lists the address of every dataset: 24 from the UCI Machine Learning Repository, 65 from OpenML, one from ASlib, and AlleNoise (MIT), CIFAR-10N (CC BY-NC 4.0) and CIFAR-10. The extensions add 33 OpenML tables, three UCI tables, CIFAR-100 and CIFAR-100N (`study/ext/EXT.json`, `data/get_ext.py`). Each has its own terms of use.
 
 ## License
 
