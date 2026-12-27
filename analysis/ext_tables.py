@@ -1,4 +1,4 @@
-"""Tables of the exploratory extensions (Tables 9 to 11 and D1 to D6). Run results/unpack.py first.
+"""Tables of the exploratory extensions (Tables 7 and D1 to D7). Run results/unpack.py first.
     python analysis/ext_tables.py        prints them and writes analysis/tables/Table_*.csv"""
 import csv,json,os,re,sys,numpy as np,pandas as pd
 H0=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,H0); os.chdir(os.path.join(H0,'..'))
@@ -28,7 +28,7 @@ def T10():
     D=emd(); o=[['Method']+['Log loss','Wins']*4]
     for m,l in EMN:
         r=[l]
-        for t in D: b=t[[k for k,_ in EMN]].mean().min(); x=t[m].mean(); r+=[f'**{x:.3f}**' if x==b else f'{x:.3f}','–' if m=='irbl' else str(wins(t[m],t.irbl))]
+        for t in D: b=t[[k for k,_ in EMN]].mean().min(); x=t[m].mean(); r+=[f'**{x:.3f}**' if abs(x-b)<1e-9 else f'{x:.3f}','–' if m=='irbl' else str(wins(t[m],t.irbl))]
         o.append(r)
     return o
 def T11():
@@ -73,6 +73,7 @@ GRP=dict(T9=[('',2,0),('Deletion',3,1),('Repair',3,1)],T10=[('',1,0),('AlleNoise
 if __name__=='__main__':
     os.makedirs('analysis/tables',exist_ok=True); clean=lambda c:re.sub(r'\^|\*','',c)
     for k,(f,w,s) in TABX.items():
-        R=f(); n=k[1:] if k[0]=='T' else k; print('\nTable',n); [print(' | '.join(r)) for r in R]
+        if k=='T9': continue   # replaced by Table 6 (compare.py)
+        R=f(); n=dict(T10='7',T11='D7').get(k,k); print('\nTable',n); [print(' | '.join(r)) for r in R]
         with open(f'analysis/tables/Table_{n}.csv','w',newline='',encoding='utf-8-sig') as g: csv.writer(g,lineterminator='\n').writerows([[clean(c) for c in r] for r in R])
     e=lx('EM'); g=e.groupby(np.where(e.set.str.startswith('alle'),'alle',np.where(e.set.str.startswith('cifar'),'cifar',np.where(e.pool=='HUMAN','c100','natb')))); print(g[['learned','skew','auc_po','flag_prec']].mean().round(3))

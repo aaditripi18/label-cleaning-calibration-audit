@@ -1,6 +1,6 @@
-# When does deleting label errors distort predicted probabilities?
+# Probability distortion from label-error deletion
 
-Protocol, code and results for the paper *When Does Deleting Label Errors Distort Predicted Probabilities? Theory, Evidence, and an Audit-Based Repair* by Aaditya Tripathi and Parthiban Krishnamoorthy (Vellore Institute of Technology).
+Protocol, code and results for the paper *Probability Distortion from Label-Error Deletion: Theory, Empirical Evidence, and an Audit-Based Repair* by Aaditya Tripathi and Parthiban Krishnamoorthy (Vellore Institute of Technology).
 
 Label-cleaning tools flag rows whose labels look wrong, and the flagged rows are usually deleted before a classifier is refitted. This study measures what the deletion does to predicted probabilities on tabular data, and tests a repair that uses 200 checked labels.
 
@@ -23,7 +23,7 @@ Label-cleaning tools flag rows whose labels look wrong, and the flagged rows are
 
 On real errors an existing method, importance reweighting (IRBL), was better than the repair on 18 of 30 tasks. With 10% of the audit answers wrong, the repair beat plain deletion on 5 of 12 datasets only. `RESULTS.md` has the replication and the sweeps.
 
-The title of the paper was changed after these results were known. `PROTOCOL.md` is unchanged and carries the earlier title.
+The title of the paper was changed after these results were known. `PROTOCOL.md` is unchanged and carries the first title. Versions 1.0.0 and 1.1.0 of this repository carry a second one, "When Does Deleting Label Errors Distort Predicted Probabilities? Theory, Evidence, and an Audit-Based Repair".
 
 ## Exploratory extensions (version 1.1.0)
 
@@ -40,6 +40,13 @@ These 6,750 runs were planned after the results above were known (`study/ext/PLA
 
 CatBoost was not used in these runs, because its library could no longer be loaded on the study computer. CIFAR-100N comes from the same project as CIFAR-10N and is only partly independent.
 
+## Later checks (version 1.2.0)
+
+Two checks were added after all other results were known (`study/ext2/PLAN.md`). They carry no verdicts and change none.
+
+- **Bayes error.** With four other estimators the verdicts on H1b, H4 and H8 stay the same. The accuracy of the crossover rule depends on the estimator: at 10% symmetric noise it is right on 28 of 36 datasets with the locked estimate, and on 22 or 23 with nearest neighbours or logistic regression.
+- **LWCal.** The code gives the same predictions as a second implementation written from the equations of its paper. The authors' own code was not run.
+
 ## Contents
 
 | Path | Content |
@@ -49,6 +56,7 @@ CatBoost was not used in these runs, because its library could no longer be load
 | `study/` | Study code, task list, verdict script (`judge.py`) and later breakdowns (`report*.py`) |
 | `pilot/` | Method code used by the study, dataset lists, and the criteria and verdict of the early run |
 | `study/ext/` | Plan, code, dataset lists and hashes of the exploratory extensions |
+| `study/ext2/`, `results/ext2/` | Plan, code and results of the two later checks |
 | `data/` | Scripts that download the source data and rebuild the tables |
 | `results/archives/`, `results/ext/archives/` | Per-run results of the study and of the extensions, packed |
 | `results/study/` | Verdicts, estimated Bayes errors, breakdowns, and hashes of all result files |
@@ -65,12 +73,15 @@ pip install -r study/requirements.txt matplotlib --extra-index-url https://downl
 python results/unpack.py
 python study/check_hashes.py
 python study/judge.py
+python analysis/theory_clip.py
 python analysis/tables.py
 python analysis/figures.py
 python analysis/ext_tables.py
 python analysis/ext_figures.py
+python analysis/compare.py
+python analysis/bayes_sens.py
+python analysis/workflow.py
 python analysis/theory_numeric.py
-python analysis/theory_clip.py
 python analysis/theory_check2.py
 ```
 
@@ -105,6 +116,8 @@ python study/ext/cifar100_features.py
 python study/ext/hygiene.py
 python study/ext/ext.py NATB,CALIB,HUMAN,EM,DET,AUD,HAUD,MC 12
 python study/ext/ext.py COST 1
+python study/ext2/bayes_check.py 12
+python study/ext2/lwcal_check.py
 ```
 
 ## Data

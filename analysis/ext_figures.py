@@ -1,4 +1,4 @@
-"""New figures from the exploratory extensions: Figure_7 (audit size and quality), Figure_8 (reliability). Same style as figures.py."""
+"""New figures from the exploratory extensions: Figure_D1 (audit size and quality), Figure_5 (reliability). Same style as figures.py."""
 import sys,os; sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from ext_results import *; from results import FR,AF,LAB,MOD,NOI
 import matplotlib;matplotlib.use('Agg');import matplotlib.pyplot as plt
@@ -21,7 +21,7 @@ def f7():
         x.plot([0,1],[0,1],color='k',lw=.8,ls='--')
         for m in('raw','cl','stack','prop'):c,mk,l=ST[m];p,q=rel(g[g.m==m]);x.plot(p,q,color=c,marker=mk,ms=3.8,lw=1.2,label=l,clip_on=False)
         x.set_title(t,loc='left');x.set_xlabel('Predicted probability');x.set_xlim(0,1);x.set_ylim(0,1);x.set_xticks([0,.5,1],['0','0.5','1']);x.set_aspect('equal')
-    a[0].set_ylabel('Observed frequency');h,l=a[0].get_legend_handles_labels();f.legend(h,l,ncol=4,loc='outside upper center',frameon=False,columnspacing=1.2,handletextpad=.4);fig(f,'Figure_8')
+    a[0].set_ylabel('Observed frequency');h,l=a[0].get_legend_handles_labels();f.legend(h,l,ncol=4,loc='outside upper center',frameon=False,columnspacing=1.2,handletextpad=.4);fig(f,'Figure_5')
 def f8():
     d=lx('AUD');b=V(d[d.M==0]).raw;f,a=plt.subplots(1,3,figsize=(WD,2.95),sharey=True,layout='constrained')
     def line(x,g,X,key):
@@ -33,5 +33,5 @@ def f8():
     M=[25,50,100,150,200,400,800];w=[0,.01,.025,.05,.1,.15];line(a[0],d[(d.type=='none')],M,'M');a[0].tick_params(axis='x',labelsize=8);z=d[(d.type=='none')&(d.M==200)]
     for x,t in((a[1],'random'),(a[2],'unsure')):line(x,pd.concat([z,d[d.type==t]]),w,'wrong');x.set_xlabel('Wrong audit answers (%)');x.tick_params(axis='x',labelsize=8)
     a[0].set_xlabel('Labels checked');a[0].set_ylabel('Log loss against untouched data (%)');[x.set_title(t,loc='left') for x,t in zip(a,('(a) Audit size','(b) Random mistakes','(c) Mistakes where unsure'))]
-    h,l=a[0].get_legend_handles_labels();f.legend(h,l,ncol=4,loc='outside upper center',frameon=False,columnspacing=1.2,handletextpad=.4);fig(f,'Figure_7')
+    h,l=a[0].get_legend_handles_labels();f.legend(h,l,ncol=4,loc='outside upper center',frameon=False,columnspacing=1.2,handletextpad=.4);fig(f,'Figure_D1')
 if __name__=='__main__': [globals()[k]() for k in(sys.argv[1:] or ['f7','f8'])];print('ok')

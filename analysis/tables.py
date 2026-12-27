@@ -1,4 +1,4 @@
-"""Rebuilds every results table of the paper from the per-run files (run results/unpack.py first). Table 1 of the paper is a literature summary and is not included.
+"""Rebuilds every results table of the paper from the per-run files (run results/unpack.py first). Tables 1, 2 and 8 of the paper are text and are not included. Table 6 is in compare.py, Table C7 in bayes_sens.py and Tables 7 and D1 to D7 in ext_tables.py.
     python analysis/tables.py        writes analysis/tables/Table_*.csv"""
 import csv,json,os,re,sys,warnings;warnings.simplefilter('ignore')
 H0=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,H0);os.chdir(os.path.join(H0,'..'))
@@ -131,6 +131,7 @@ TAB=dict(T2=(T2,[1.0,5.2,3.7,3.7,2.4],8.5),T3=(T3,[4.4,1.4,3.2,1.2,1.3,1.4,1.4,1
  A1=(A1,[3]*5,8.5),B4=(B4,[2]*8,8),B1=(B1,[4.6,2.7,1.2,1.7,1.7,2.1,2.0],8.5),B2=(B2,[4.8,2.8,1.9,1.9,2.4,2.2],8.5),B3=(B3,[1.2,9.6,1.6,1.7,1.9],8.5),C1=(lambda:full(t,nice),FW,7.5),C2=(lambda:full(T,lambda s:RN[s],'Task'),[1.6]+[1.2]*12,7.5),C3=(lambda:full(u,nice),FW,7.5),C4=(C4,[2.6,3.2,1.6,2.4,1.8,2.2,2.2],9),C5=(C5,[4.6,2.0,2.2,2.4,2.0,2.0],9),C6=(C6,[5.5,1.9,1.7,1.9,1.8,1.6,1.6],8.5))
 if __name__=='__main__':
     os.makedirs('analysis/tables',exist_ok=True);clean=lambda c:re.sub(r'\^|\*','',c)
+    NO=dict(T2='3',T3='4',T4='5',T5='C10',T6='C8',T7='C9',T8='C11')   # numbers in the paper
     for k,v in TAB.items():
-        with open(f'analysis/tables/Table_{k[1:] if k[0]=="T" else k}.csv','w',newline='',encoding='utf-8-sig') as f:csv.writer(f,lineterminator='\n').writerows([[clean(c) for c in r] for r in v[0]()])
+        with open(f'analysis/tables/Table_{NO.get(k,k)}.csv','w',newline='',encoding='utf-8-sig') as f:csv.writer(f,lineterminator='\n').writerows([[clean(c) for c in r] for r in v[0]()])
     print(len(TAB),'tables written')
